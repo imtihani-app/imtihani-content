@@ -1,16 +1,16 @@
 {
   "packs": [
     {
-      "bytes": 1083,
-      "count": 2,
+      "bytes": 233657,
+      "count": 113,
       "grade": "p2",
       "minAppVersion": "1.8.0",
-      "packVersion": 1,
-      "publishedAt": "2026-12-15T18:00:00Z",
-      "sha256": "1cbdb8f2f54d9cfcfb91d791e1fa462e4802b81493322ac79643ded15e9521e3",
+      "packVersion": 2,
+      "publishedAt": "2026-12-15T18:20:00Z",
+      "sha256": "0377566f5eaf7cfcd42443b842bb31d1e22022604717a84a3c5868d000a8dca2",
       "subject": "math",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-math-1-v1.json"
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-math-1-v2.json"
     }
   ],
   "schema": "imtihani-manifest-1"
