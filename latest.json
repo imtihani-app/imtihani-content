@@ -35,6 +35,18 @@
       "subject": "social",
       "term": 1,
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-social-1-v2.json"
+    },
+    {
+      "bytes": 241637,
+      "count": 180,
+      "grade": "p2",
+      "minAppVersion": "1.8.1",
+      "packVersion": 1,
+      "publishedAt": "2026-12-15T19:15:00Z",
+      "sha256": "b03e52a403a5ee7e584e5036f2f11da1d12ba52ccf85aef7418d365b6613d44f",
+      "subject": "english",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-english-1-v1.json"
     }
   ],
   "schema": "imtihani-manifest-1"
