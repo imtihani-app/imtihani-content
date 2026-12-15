@@ -56,3 +56,5 @@ Verify, from any client, no sign-in:
 - Publishing runs through the browser session. The fine-grained repo token in the vault expires
   2027-12-15 and is for API use by a human; an agent cannot read it back, so an automated publish uses the
   signed-in browser, not the token.
+- jsDelivr can take a minute or two to serve a file that was just committed. If the pack URL 404s right after
+  publishing, purge it and retry before assuming the publish failed; the release-asset URL always works at once.
