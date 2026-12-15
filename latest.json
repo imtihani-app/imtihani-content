@@ -23,6 +23,18 @@
       "subject": "science",
       "term": 1,
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-science-1-v1.json"
+    },
+    {
+      "bytes": 158136,
+      "count": 112,
+      "grade": "p2",
+      "minAppVersion": "1.8.1",
+      "packVersion": 2,
+      "publishedAt": "2026-12-15T18:44:00Z",
+      "sha256": "8365355344a0540dd735c7eda43bb0f6ab760c82240877e94be9bc32bb32ff05",
+      "subject": "social",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-social-1-v2.json"
     }
   ],
   "schema": "imtihani-manifest-1"
