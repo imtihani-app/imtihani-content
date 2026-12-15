@@ -49,16 +49,16 @@
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-english-1-v1.json"
     },
     {
-      "bytes": 120344,
-      "count": 90,
+      "bytes": 143004,
+      "count": 121,
       "grade": "p2",
       "minAppVersion": "1.8.1",
-      "packVersion": 2,
-      "publishedAt": "2026-12-15T19:25:00Z",
-      "sha256": "275ac4e0031f301f6c8563a84acd4ca6a8bcf52f89646eea617c4d67a4e5544d",
+      "packVersion": 3,
+      "publishedAt": "2026-12-15T19:26:00Z",
+      "sha256": "d770e96d6b2e457e7260767622430606b6893f04101aa1daeb4735e2d2d3f278",
       "subject": "arabic",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-arabic-1-v2.json"
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-arabic-1-v3.json"
     }
   ],
   "schema": "imtihani-manifest-1"
