@@ -11,6 +11,18 @@
       "subject": "math",
       "term": 1,
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-math-1-v2.json"
+    },
+    {
+      "bytes": 263522,
+      "count": 251,
+      "grade": "p2",
+      "minAppVersion": "1.8.1",
+      "packVersion": 1,
+      "publishedAt": "2026-12-15T18:40:00Z",
+      "sha256": "10f69cf156a9dd8a62b9fc9534b28cb579b64e2b6663f82ff1123be8a92b5cfa",
+      "subject": "science",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-science-1-v1.json"
     }
   ],
   "schema": "imtihani-manifest-1"
