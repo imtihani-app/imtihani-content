@@ -1,0 +1,51 @@
+{
+ "grade": "p2",
+ "packVersion": 1,
+ "questions": [
+  {
+   "answer": 2,
+   "diff": "easy",
+   "explain": "√5 ≈ 2.236… غير نسبي. أما 0.3 = 3/10، و√(9/25) = 3/5، و∛−125 = −5 فكلها نسبية.",
+   "figure": "",
+   "id": "p2-math-1-q1",
+   "lesson": "l1",
+   "marks": 1,
+   "options": [
+    "0.3",
+    "⁦√(9/25)⁩",
+    "√5",
+    "∛−125"
+   ],
+   "page": "ص 6",
+   "prompt": "أي من الأعداد التالية عدد غير نسبي؟",
+   "review": "approved",
+   "src": "book",
+   "type": "mcq",
+   "unit": "u1"
+  },
+  {
+   "answer": 0,
+   "diff": "easy",
+   "explain": "36 < 41 < 49 أي 6 < √41 < 7، و41 أقرب إلى 36، فالتقدير 6.",
+   "figure": "",
+   "id": "p2-math-1-q2",
+   "lesson": "l1",
+   "marks": 1,
+   "options": [
+    "6",
+    "7",
+    "36",
+    "49"
+   ],
+   "page": "ص 6",
+   "prompt": "ما تقدير العدد √41 لأقرب عدد صحيح؟",
+   "review": "approved",
+   "src": "book",
+   "type": "mcq",
+   "unit": "u1"
+  }
+ ],
+ "schema": "imtihani-pack-1",
+ "subject": "math",
+ "term": 1
+}
