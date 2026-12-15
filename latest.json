@@ -10,7 +10,7 @@
       "sha256": "0377566f5eaf7cfcd42443b842bb31d1e22022604717a84a3c5868d000a8dca2",
       "subject": "math",
       "term": 1,
-      "url": "https://github.com/imtihani-app/imtihani-content/releases/download/bank-p2-math-1-v2/pack-p2-math-1-v2.json"
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-math-1-v2.json"
     }
   ],
   "schema": "imtihani-manifest-1"
