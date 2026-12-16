@@ -14,16 +14,16 @@
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-math-1-v2.json"
     },
     {
-      "bytes": 263522,
-      "count": 251,
+      "bytes": 264706,
+      "count": 252,
       "grade": "p2",
       "minAppVersion": "1.8.1",
-      "packVersion": 1,
-      "publishedAt": "2026-12-15T18:40:00Z",
-      "sha256": "10f69cf156a9dd8a62b9fc9534b28cb579b64e2b6663f82ff1123be8a92b5cfa",
+      "packVersion": 2,
+      "publishedAt": "2026-12-16T05:30:00Z",
+      "sha256": "2cf010ef9d675a0a16a5f7ba3fcbee5937b99d8e492da176f3899ed0a07927eb",
       "subject": "science",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-science-1-v1.json"
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-science-1-v2.json"
     },
     {
       "bytes": 166356,
@@ -38,16 +38,16 @@
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-social-1-v3.json"
     },
     {
-      "bytes": 241632,
+      "bytes": 284516,
       "count": 180,
       "grade": "p2",
       "minAppVersion": "1.8.1",
-      "packVersion": 2,
-      "publishedAt": "2026-12-15T19:41:00Z",
-      "sha256": "1abf133b80ee6cf327894245a03ef6a00f5176d517cdfbc1fd030981b37dbc5d",
+      "packVersion": 3,
+      "publishedAt": "2026-12-16T05:30:00Z",
+      "sha256": "4d523d29a123c66e644b6592dcbca5438622d99c80c81827f754b47fa832c924",
       "subject": "english",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-english-1-v2.json"
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-english-1-v3.json"
     },
     {
       "bytes": 156078,
