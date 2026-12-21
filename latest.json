@@ -132,6 +132,18 @@
       "subject": "arabic",
       "term": 1,
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p6-arabic-1-v3.json"
+    },
+    {
+      "bytes": 125072,
+      "count": 215,
+      "grade": "p6",
+      "minAppVersion": "1.9.5",
+      "packVersion": 3,
+      "publishedAt": "2026-12-21T11:50:00Z",
+      "sha256": "2bc1254431fc88f27ff64bf8bcebbe500b614f61d47ce8bc76b610006c71ed08",
+      "subject": "science",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p6-science-1-v3.json"
     }
   ]
 }
