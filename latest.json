@@ -108,6 +108,18 @@
       "subject": "english",
       "term": 1,
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p6-english-1-v3.json"
+    },
+    {
+      "bytes": 223786,
+      "count": 475,
+      "grade": "p6",
+      "minAppVersion": "1.9.5",
+      "packVersion": 3,
+      "publishedAt": "2026-12-21T11:40:00Z",
+      "sha256": "fcaa5927551763461044a076d0b220aa6ca18abc6d6eea268beda1fe6ee728d4",
+      "subject": "social",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p6-social-1-v3.json"
     }
   ]
 }
