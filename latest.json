@@ -50,16 +50,52 @@
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-english-1-v3.json"
     },
     {
-      "bytes": 156078,
-      "count": 139,
+      "bytes": 210187,
+      "count": 199,
       "grade": "p2",
-      "minAppVersion": "1.8.1",
-      "packVersion": 4,
-      "publishedAt": "2026-12-15T19:41:00Z",
-      "sha256": "f8e9711ebe15bec301afe91335b1d9914178cb223ef50c14170c1487a40faa65",
+      "minAppVersion": "1.9.5",
+      "packVersion": 7,
+      "publishedAt": "2026-12-21T11:24:32Z",
+      "sha256": "1d6591847c6a0eeab0e98482ee297d5476e17fa229ca6e4ff5d2c017d6c01a33",
       "subject": "arabic",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-arabic-1-v4.json"
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-arabic-1-v7.json"
+    },
+    {
+      "bytes": 82278,
+      "count": 151,
+      "grade": "p6",
+      "minAppVersion": "1.9.6",
+      "packVersion": 3,
+      "publishedAt": "2026-12-21T11:25:00Z",
+      "sha256": "8eaafb194fa44ca08a8d1eb7b53ecebe470a0d5be044bb1f7d45c9cffb53ffcb",
+      "subject": "religion",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p6-religion-1-v3.json"
+    },
+    {
+      "bytes": 105811,
+      "count": 214,
+      "grade": "p6",
+      "minAppVersion": "1.9.6",
+      "packVersion": 1,
+      "publishedAt": "2026-12-21T11:30:00Z",
+      "sha256": "2a31bb39641e4adcc1e2c194868ba2f0d749ce56b8a3b22359e0a118a52e2e81",
+      "subject": "ict",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p6-ict-1-v1.json"
+    },
+    {
+      "bytes": 428866,
+      "count": 483,
+      "grade": "p6",
+      "minAppVersion": "1.9.5",
+      "packVersion": 2,
+      "publishedAt": "2026-12-21T11:30:00Z",
+      "sha256": "93996c345a3171b910451a47940c112c5839c8ae82dc791c2f8b3b102a62adc1",
+      "subject": "math",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p6-math-1-v2.json"
     }
   ]
 }
