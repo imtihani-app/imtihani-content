@@ -26,16 +26,16 @@
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-science-1-v2.json"
     },
     {
-      "bytes": 166356,
-      "count": 126,
+      "bytes": 237007,
+      "count": 174,
       "grade": "p2",
-      "minAppVersion": "1.8.1",
-      "packVersion": 3,
-      "publishedAt": "2026-12-15T19:41:00Z",
-      "sha256": "1b98009b5b8f98068542a316a845d38eba3f4ce0169291d8d59e572ad7f60c03",
+      "minAppVersion": "1.9.5",
+      "packVersion": 4,
+      "publishedAt": "2026-12-21T11:57:38Z",
+      "sha256": "8e951c7d1a9dc3964245c6cbc913cc81cf41efb2ea7e09d9d699876a70dc98ec",
       "subject": "social",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-social-1-v3.json"
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-social-1-v4.json"
     },
     {
       "bytes": 284516,
