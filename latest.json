@@ -298,6 +298,56 @@
       "version": 1
     },
     {
+      "bytes": 2732301,
+      "grade": "p2",
+      "name": "audio-p2-social-1-u1-s",
+      "subject": "social",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-social-1-u1-s/audio-p2-social-1-u1-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 5241380,
+      "grade": "p2",
+      "name": "audio-p2-social-1-u2-s",
+      "subject": "social",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-social-1-u2-s/audio-p2-social-1-u2-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 3111250,
+      "grade": "p2",
+      "name": "audio-p2-social-1-u3-s",
+      "subject": "social",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-social-1-u3-s/audio-p2-social-1-u3-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 2192015,
+      "grade": "p2",
+      "name": "audio-p2-social-1-u4-s",
+      "subject": "social",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-social-1-u4-s/audio-p2-social-1-u4-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 1473689,
+      "grade": "p2",
+      "name": "audio-p2-social-1-u5-s",
+      "subject": "social",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-social-1-u5-s/audio-p2-social-1-u5-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
       "bytes": 3606966,
       "grade": "p6",
       "name": "audio-p6-arabic-1-u1-a",
