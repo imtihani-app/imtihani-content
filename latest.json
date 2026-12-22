@@ -148,30 +148,63 @@
   ],
   "audio": [
     {
-      "bytes": 2379831,
+      "bytes": 3606966,
       "grade": "p6",
-      "name": "audio-p6-arabic-1-u1",
+      "name": "audio-p6-arabic-1-u1-a",
       "subject": "arabic",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-arabic-1-u1/audio-p6-arabic-1-u1.json",
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-arabic-1-u1-a/audio-p6-arabic-1-u1-a.json",
+      "variant": "arwa",
       "version": 1
     },
     {
-      "bytes": 2249671,
+      "bytes": 3432570,
       "grade": "p6",
-      "name": "audio-p6-arabic-1-u2",
+      "name": "audio-p6-arabic-1-u1-s",
       "subject": "arabic",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-arabic-1-u2/audio-p6-arabic-1-u2.json",
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-arabic-1-u1-s/audio-p6-arabic-1-u1-s.json",
+      "variant": "anas",
       "version": 1
     },
     {
-      "bytes": 2266081,
+      "bytes": 3438175,
       "grade": "p6",
-      "name": "audio-p6-arabic-1-u3",
+      "name": "audio-p6-arabic-1-u2-a",
       "subject": "arabic",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-arabic-1-u3/audio-p6-arabic-1-u3.json",
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-arabic-1-u2-a/audio-p6-arabic-1-u2-a.json",
+      "variant": "arwa",
+      "version": 1
+    },
+    {
+      "bytes": 3372290,
+      "grade": "p6",
+      "name": "audio-p6-arabic-1-u2-s",
+      "subject": "arabic",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-arabic-1-u2-s/audio-p6-arabic-1-u2-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 3501254,
+      "grade": "p6",
+      "name": "audio-p6-arabic-1-u3-a",
+      "subject": "arabic",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-arabic-1-u3-a/audio-p6-arabic-1-u3-a.json",
+      "variant": "arwa",
+      "version": 1
+    },
+    {
+      "bytes": 3378078,
+      "grade": "p6",
+      "name": "audio-p6-arabic-1-u3-s",
+      "subject": "arabic",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-arabic-1-u3-s/audio-p6-arabic-1-u3-s.json",
+      "variant": "anas",
       "version": 1
     },
     {
@@ -415,12 +448,23 @@
       "version": 1
     },
     {
-      "bytes": 2004945,
+      "bytes": 2495290,
       "grade": "p6",
-      "name": "audio-p6-science-1",
+      "name": "audio-p6-science-1-a",
       "subject": "science",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-science-1/audio-p6-science-1.json",
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-science-1-a/audio-p6-science-1-a.json",
+      "variant": "arwa",
+      "version": 1
+    },
+    {
+      "bytes": 2470966,
+      "grade": "p6",
+      "name": "audio-p6-science-1-s",
+      "subject": "science",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-science-1-s/audio-p6-science-1-s.json",
+      "variant": "anas",
       "version": 1
     }
   ]
