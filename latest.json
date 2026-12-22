@@ -208,6 +208,26 @@
       "version": 1
     },
     {
+      "bytes": 3367989,
+      "grade": "p6",
+      "name": "audio-p6-english-1-a",
+      "subject": "english",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-english-1-a/audio-p6-english-1-a.json",
+      "variant": "arwa",
+      "version": 1
+    },
+    {
+      "bytes": 3362050,
+      "grade": "p6",
+      "name": "audio-p6-english-1-s",
+      "subject": "english",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-english-1-s/audio-p6-english-1-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
       "bytes": 3578254,
       "grade": "p6",
       "name": "audio-p6-ict-1-u1-a",
@@ -464,6 +484,26 @@
       "subject": "science",
       "term": 1,
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-science-1-s/audio-p6-science-1-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 2779165,
+      "grade": "p6",
+      "name": "audio-p6-social-1-a",
+      "subject": "social",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-social-1-a/audio-p6-social-1-a.json",
+      "variant": "arwa",
+      "version": 1
+    },
+    {
+      "bytes": 2742657,
+      "grade": "p6",
+      "name": "audio-p6-social-1-s",
+      "subject": "social",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-social-1-s/audio-p6-social-1-s.json",
       "variant": "anas",
       "version": 1
     }
