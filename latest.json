@@ -198,6 +198,56 @@
       "version": 1
     },
     {
+      "bytes": 5256046,
+      "grade": "p2",
+      "name": "audio-p2-science-1-u1-s",
+      "subject": "science",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-science-1-u1-s/audio-p2-science-1-u1-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 3402177,
+      "grade": "p2",
+      "name": "audio-p2-science-1-u2-s",
+      "subject": "science",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-science-1-u2-s/audio-p2-science-1-u2-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 2742535,
+      "grade": "p2",
+      "name": "audio-p2-science-1-u3-s",
+      "subject": "science",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-science-1-u3-s/audio-p2-science-1-u3-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 2975618,
+      "grade": "p2",
+      "name": "audio-p2-science-1-u4-s",
+      "subject": "science",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-science-1-u4-s/audio-p2-science-1-u4-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 1343232,
+      "grade": "p2",
+      "name": "audio-p2-science-1-u5-s",
+      "subject": "science",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-science-1-u5-s/audio-p2-science-1-u5-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
       "bytes": 3606966,
       "grade": "p6",
       "name": "audio-p6-arabic-1-u1-a",
