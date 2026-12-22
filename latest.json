@@ -175,6 +175,24 @@
       "version": 1
     },
     {
+      "bytes": 3791251,
+      "grade": "p6",
+      "name": "audio-p6-ict-1-u1",
+      "subject": "ict",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-ict-1-u1/audio-p6-ict-1-u1.json",
+      "version": 1
+    },
+    {
+      "bytes": 3706617,
+      "grade": "p6",
+      "name": "audio-p6-ict-1-u2",
+      "subject": "ict",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-ict-1-u2/audio-p6-ict-1-u2.json",
+      "version": 1
+    },
+    {
       "bytes": 2570486,
       "grade": "p6",
       "name": "audio-p6-math-1-u1",
@@ -235,6 +253,33 @@
       "subject": "math",
       "term": 1,
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-math-1-u7/audio-p6-math-1-u7.json",
+      "version": 1
+    },
+    {
+      "bytes": 3001056,
+      "grade": "p6",
+      "name": "audio-p6-religion-1-u1",
+      "subject": "religion",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-religion-1-u1/audio-p6-religion-1-u1.json",
+      "version": 1
+    },
+    {
+      "bytes": 3065017,
+      "grade": "p6",
+      "name": "audio-p6-religion-1-u2",
+      "subject": "religion",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-religion-1-u2/audio-p6-religion-1-u2.json",
+      "version": 1
+    },
+    {
+      "bytes": 2702198,
+      "grade": "p6",
+      "name": "audio-p6-religion-1-u3",
+      "subject": "religion",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p6-religion-1-u3/audio-p6-religion-1-u3.json",
       "version": 1
     },
     {
