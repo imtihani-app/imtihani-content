@@ -148,6 +148,56 @@
   ],
   "audio": [
     {
+      "bytes": 7414213,
+      "grade": "p2",
+      "name": "audio-p2-math-1-u1-s",
+      "subject": "math",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-math-1-u1-s/audio-p2-math-1-u1-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 6127222,
+      "grade": "p2",
+      "name": "audio-p2-math-1-u2-s",
+      "subject": "math",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-math-1-u2-s/audio-p2-math-1-u2-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 6548212,
+      "grade": "p2",
+      "name": "audio-p2-math-1-u3-s",
+      "subject": "math",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-math-1-u3-s/audio-p2-math-1-u3-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 1704890,
+      "grade": "p2",
+      "name": "audio-p2-math-1-u4-s",
+      "subject": "math",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-math-1-u4-s/audio-p2-math-1-u4-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
+      "bytes": 1152918,
+      "grade": "p2",
+      "name": "audio-p2-math-1-u5-s",
+      "subject": "math",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/audio/audio-p2-math-1-u5-s/audio-p2-math-1-u5-s.json",
+      "variant": "anas",
+      "version": 1
+    },
+    {
       "bytes": 3606966,
       "grade": "p6",
       "name": "audio-p6-arabic-1-u1-a",
