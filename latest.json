@@ -874,6 +874,30 @@
       "subject": "english",
       "term": 1,
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p6-english-1-paper1-v2.json"
+    },
+    {
+      "bytes": 15515,
+      "durationMin": 150,
+      "grade": "p6",
+      "id": "p6-arabic-1-paper1",
+      "marks": 30,
+      "paperVersion": 1,
+      "sha256": "087ffad3beb4593611629f619b3ab565185490be3bc96bade325dfb00f3cbaab",
+      "subject": "arabic",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p6-arabic-1-paper1.json"
+    },
+    {
+      "bytes": 12204,
+      "durationMin": 150,
+      "grade": "p6",
+      "id": "p6-science-1-paper1",
+      "marks": 20,
+      "paperVersion": 1,
+      "sha256": "5e577db6ce070749d2a8bb311a1c476d0e88e54c56812404f5a520e2bed09709",
+      "subject": "science",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p6-science-1-paper1.json"
     }
   ]
 }
