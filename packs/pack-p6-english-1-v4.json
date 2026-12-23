@@ -1,0 +1,7346 @@
+{
+ "schema": "imtihani-pack-1",
+ "grade": "p6",
+ "subject": "english",
+ "term": 1,
+ "packVersion": 4,
+ "key": "p6:english:1",
+ "publishedAt": "2026-12-21T11:40:00Z",
+ "reviewedAt": "2026-12-21",
+ "lessonsReviewedAt": "2026-12-21",
+ "units": [
+  {
+   "id": "u1",
+   "title": "الوحدة 1: Amazing Places in Egypt",
+   "month": "oct",
+   "on": true
+  },
+  {
+   "id": "u2",
+   "title": "الوحدة 2: Our Nature",
+   "month": "oct",
+   "on": true
+  },
+  {
+   "id": "u3",
+   "title": "الوحدة 3: Community Builders",
+   "month": "oct",
+   "on": true
+  },
+  {
+   "id": "u4",
+   "title": "الوحدة 4: Resources Around Us",
+   "month": "nov",
+   "on": true
+  },
+  {
+   "id": "u5",
+   "title": "الوحدة 5: Made in Egypt",
+   "month": "nov",
+   "on": true
+  },
+  {
+   "id": "u6",
+   "title": "الوحدة 6: The Water Savers",
+   "month": "dec",
+   "on": true
+  }
+ ],
+ "lessons": {
+  "p6:english:1:u1:rev": {
+   "id": "rev",
+   "unit": "u1",
+   "title": "مراجعة الوحدة 1: Amazing Places in Egypt",
+   "unitAr": "الوحدة 1",
+   "en": "",
+   "pages": "ص 7",
+   "source": "book",
+   "review": "approved",
+   "steps": [
+    {
+     "t": "cover",
+     "kicker": "الوحدة 1 · مراجعة نهائية",
+     "title": "Amazing Places in Egypt",
+     "line": "أماكن مصرية وحياة يومية وكلمات متكررة",
+     "meta": "مراجعة مركزة · 5 دروس",
+     "page": "ص 7"
+    },
+    {
+     "t": "note",
+     "kicker": "كلمات متكررة",
+     "title": "أفعال الحرفة والصنعة",
+     "lines": [
+      "⁦carpenters⁩ يعملون الأثاث، و⁦weavers⁩ ينسجون الصوف على ⁦looms⁩.",
+      "⁦dye⁩ يعني يصبغ، و⁦harvest⁩ يعني يحصد، و⁦accompany⁩ يعني يرافق.",
+      "⁦souvenirs⁩ هدايا تذكارية، و⁦ancient sites⁩ أماكن أثرية.",
+      "في القرى: ⁦crops⁩ محاصيل، و⁦wool⁩ صوف، و⁦fishing boats⁩ مراكب صيد."
+     ],
+     "page": "ص 8–14"
+    },
+    {
+     "t": "note",
+     "kicker": "Ras Mohamed",
+     "title": "محمية في جنوب سيناء",
+     "lines": [
+      "⁦Ras Mohamed National Park⁩ محمية في جنوب سيناء، وليست في الشمال.",
+      "⁦protected area⁩ معناها منطقة محمية، ولذلك يجب أن يعتني الناس بها.",
+      "فيها سباحة وغطس ⁦diving⁩ وشعاب و⁦mangrove trees⁩، ويعيش قربها ⁦Bedouins⁩.",
+      "الزائر يتعلم عن الطبيعة والحياة البحرية وكيف يحميها، ويحافظ على نظافة المكان وهدوئه."
+     ],
+     "page": "ص 11–12"
+    },
+    {
+     "t": "note",
+     "kicker": "قاعدة",
+     "title": "Present Simple",
+     "lines": [
+      "نستخدمه للعادات والحقائق: ⁦The park has many animals.⁩",
+      "مع ⁦he/she/it⁩ نضيف ⁦s⁩: ⁦She always takes photos.⁩",
+      "النفي: ⁦don't/doesn't⁩ + المصدر: ⁦She doesn't study in the afternoon.⁩",
+      "السؤال: ⁦Do/Does⁩ + الفاعل + المصدر."
+     ],
+     "page": "ص 13"
+    },
+    {
+     "t": "note",
+     "kicker": "أخطاء شائعة",
+     "title": "احترس من هذه",
+     "lines": [
+      "⁦Ras Mohamed is in the north of Sinai⁩ خطأ؛ الصحيح ⁦south⁩.",
+      "⁦She don't study⁩ خطأ؛ الصحيح ⁦doesn't study⁩.",
+      "⁦The park have many animals⁩ خطأ؛ الصحيح ⁦has⁩.",
+      "لا تخلط بين ⁦carpenter⁩ (نجار) و⁦weaver⁩ (نسّاج)."
+     ],
+     "page": "ص 12–13"
+    },
+    {
+     "t": "note",
+     "kicker": "نصيحة امتحان",
+     "title": "اقرأ السؤال كلمة بكلمة",
+     "lines": [
+      "أسئلة ⁦true/false⁩ تُغيّر كلمة واحدة فقط (north/south، can/can't) فاقرأها ببطء.",
+      "في أسئلة الأرقام تأكد من وحدة القياس المطلوبة.",
+      "في ⁦fill in⁩ اكتب الكلمة كاملة وبالهجاء الصحيح."
+     ],
+     "page": "ص 13"
+    }
+   ]
+  },
+  "p6:english:1:u2:rev": {
+   "id": "rev",
+   "unit": "u2",
+   "title": "مراجعة الوحدة 2: Our Nature",
+   "unitAr": "الوحدة 2",
+   "en": "",
+   "pages": "ص 22",
+   "source": "book",
+   "review": "approved",
+   "steps": [
+    {
+     "t": "cover",
+     "kicker": "الوحدة 2 · مراجعة نهائية",
+     "title": "Our Nature",
+     "line": "النباتات والطقس والنيل",
+     "meta": "مراجعة مركزة · 5 دروس",
+     "page": "ص 22"
+    },
+    {
+     "t": "note",
+     "kicker": "النباتات والحديقة",
+     "title": "ما يحتاجه النبات",
+     "lines": [
+      "الزيتون يُستخدم لصناعة الزيت، والأعشاب مثل ⁦basil⁩ و⁦hibiscus⁩ في الطعام والشراب.",
+      "⁦pull out the weeds⁩ إزالة الحشائش الضارة لأنها تسرق الماء والغذاء.",
+      "النبات يحتاج ماء وشمس وتربة جيدة لينمو جيدًا."
+     ],
+     "page": "ص 22–23"
+    },
+    {
+     "t": "note",
+     "kicker": "الطقس",
+     "title": "كيف نصفه؟",
+     "lines": [
+      "⁦forecast⁩ توقعات الطقس، نتحقق منها قبل الخروج.",
+      "في أسوان الشمس قوية والسماء صافية، وفي الإسكندرية الشوارع مبللة.",
+      "القبعة تحمي من الشمس، والماء والراحة في الظل عند الحر."
+     ],
+     "page": "ص 24–25"
+    },
+    {
+     "t": "note",
+     "kicker": "قاعدة",
+     "title": "Present Continuous",
+     "lines": [
+      "نستخدمه لشيء يحدث الآن: ⁦Maged is playing tennis now.⁩",
+      "التكوين: ⁦am/is/are + verb-ing⁩.",
+      "النفي: ⁦isn't/aren't + ing⁩، والسؤال: ⁦Is/Are ... ing?⁩"
+     ],
+     "page": "ص 26"
+    },
+    {
+     "t": "note",
+     "kicker": "النيل",
+     "title": "نهر مصر",
+     "lines": [
+      "النيل يجري من الجنوب إلى الشمال.",
+      "فيه أسماك وتماسيح، وقربه طيور ومحاصيل مثل القمح والخضروات.",
+      "في الماضي كان يفيض كل سنة ويأتي بتربة جيدة للزراعة."
+     ],
+     "page": "ص 28–29"
+    },
+    {
+     "t": "note",
+     "kicker": "أخطاء شائعة",
+     "title": "الفعل في صورته الصحيحة",
+     "lines": [
+      "⁦are playing⁩ للحاضر الآن، و⁦play⁩ للعادة؛ لا تخلط بينهما.",
+      "⁦They isn't playing⁩ خطأ؛ الصحيح ⁦aren't⁩.",
+      "لا تنسَ ⁦ing⁩ بعد ⁦is/are⁩."
+     ],
+     "page": "ص 26"
+    }
+   ]
+  },
+  "p6:english:1:u3:rev": {
+   "id": "rev",
+   "unit": "u3",
+   "title": "مراجعة الوحدة 3: Community Builders",
+   "unitAr": "الوحدة 3",
+   "en": "",
+   "pages": "ص 34",
+   "source": "book",
+   "review": "approved",
+   "steps": [
+    {
+     "t": "cover",
+     "kicker": "الوحدة 3 · مراجعة نهائية",
+     "title": "Community Builders",
+     "line": "وظائف تخدم المجتمع وقاعدة can",
+     "meta": "مراجعة مركزة · 5 دروس",
+     "page": "ص 34"
+    },
+    {
+     "t": "note",
+     "kicker": "وظائف",
+     "title": "من يساعد من؟",
+     "lines": [
+      "⁦traffic officer⁩ ينظم المرور ويساعد الناس على عبور الطريق.",
+      "⁦architect⁩ يصمم المباني، و⁦mechanic⁩ يصلح السيارات، و⁦paramedic⁩ يساعد المصابين في الطوارئ.",
+      "⁦tailor⁩ يخيط الملابس، و⁦water resources engineer⁩ يعمل على إيصال مياه نظيفة.",
+      "⁦street cleaners⁩ يحافظون على جمال المدينة."
+     ],
+     "page": "ص 37–39"
+    },
+    {
+     "t": "note",
+     "kicker": "قاعدة",
+     "title": "can / can't / able to",
+     "lines": [
+      "⁦can⁩ للقدرة أو الإذن: ⁦I can bring some garbage bags.⁩",
+      "⁦can't⁩ للشيء غير المسموح أو غير الممكن.",
+      "بديل القدرة: ⁦be able to⁩: ⁦I am able to run fast.⁩"
+     ],
+     "page": "ص 41"
+    },
+    {
+     "t": "note",
+     "kicker": "حل مشكلة",
+     "title": "مشكلة المرور قرب المدرسة",
+     "lines": [
+      "حدد المشكلة: المرور سريع وخطير.",
+      "اقترح حلولًا: لافتات ⁦Drive slowly⁩، السير أو ركوب الدراجة، أكياس للقمامة.",
+      "اكتب الجملة كاملة: ⁦We should walk or ride bikes.⁩"
+     ],
+     "page": "ص 40–41"
+    },
+    {
+     "t": "note",
+     "kicker": "القصة",
+     "title": "The Proud Rose",
+     "lines": [
+      "وردة متكبرة وصبار متواضع.",
+      "⁦thorns⁩ أشواك، ⁦petals⁩ أوراق الوردة، ⁦peck⁩ ينقر، ⁦moral⁩ العبرة.",
+      "العبرة: التواضع واللطف أفضل من التكبر، والمتعاون يجد المساعدة وقت الحاجة."
+     ],
+     "page": "ص 42–44"
+    },
+    {
+     "t": "note",
+     "kicker": "أخطاء شائعة",
+     "title": "بعد can",
+     "lines": [
+      "⁦She can't to walk⁩ خطأ؛ بعد ⁦can/can't⁩ الفعل مجرد بلا ⁦to⁩.",
+      "⁦can not⁩ تُكتب ⁦cannot⁩ أو ⁦can't⁩.",
+      "⁦is able to⁩ تحتاج ⁦to⁩، بخلاف ⁦can⁩."
+     ],
+     "page": "ص 41"
+    }
+   ]
+  },
+  "p6:english:1:u4:rev": {
+   "id": "rev",
+   "unit": "u4",
+   "title": "مراجعة الوحدة 4: Resources Around Us",
+   "unitAr": "الوحدة 4",
+   "en": "",
+   "pages": "ص 54",
+   "source": "book",
+   "review": "approved",
+   "steps": [
+    {
+     "t": "cover",
+     "kicker": "الوحدة 4 · مراجعة نهائية",
+     "title": "Resources Around Us",
+     "line": "مواد مصرية وطاقة ومعادن",
+     "meta": "مراجعة مركزة · 5 دروس",
+     "page": "ص 54"
+    },
+    {
+     "t": "note",
+     "kicker": "مواد قديمة",
+     "title": "ما صنع منه المصري القديم",
+     "lines": [
+      "⁦linen⁩ من ⁦flax⁩ وكان يُستخدم في لف المومياءات.",
+      "⁦papyrus⁩ مادة كتابة تدوم طويلًا.",
+      "⁦granite⁩ حجر صلب نُحتت منه التماثيل الضخمة، والأحجار الملونة للحُلي.",
+      "⁦clay⁩ مادة طرية تُصنع منها الأواني والطوب."
+     ],
+     "page": "ص 55–57"
+    },
+    {
+     "t": "note",
+     "kicker": "الطاقة",
+     "title": "استخدامها وتوفيرها",
+     "lines": [
+      "مصر تستخدم الكهرباء والغاز والطاقة الشمسية.",
+      "⁦solar panels⁩ تحوّل ضوء الشمس إلى كهرباء نظيفة لا تلوث الهواء.",
+      "⁦pollute⁩ يلوّث، ⁦climate⁩ المناخ، ⁦protect⁩ يحمي.",
+      "المشي وركوب الدراجة في المسافات القصيرة يوفر الطاقة."
+     ],
+     "page": "ص 58–59"
+    },
+    {
+     "t": "note",
+     "kicker": "قاعدة",
+     "title": "must / mustn't / should / shouldn't",
+     "lines": [
+      "⁦must⁩ قاعدة مهمة جدًا: ⁦You must turn off the lights.⁩",
+      "⁦mustn't⁩ غير مسموح: ⁦You mustn't throw rubbish.⁩",
+      "⁦should⁩ نصيحة: ⁦You should walk to school.⁩",
+      "⁦shouldn't⁩ ليست فكرة جيدة: ⁦You shouldn't waste water.⁩",
+      "بعد الأربعة يأتي الفعل في المصدر بلا ⁦to⁩."
+     ],
+     "page": "ص 60"
+    },
+    {
+     "t": "note",
+     "kicker": "معادن مصر",
+     "title": "تحت الأرض",
+     "lines": [
+      "⁦minerals⁩ أشياء ثمينة تحت الأرض.",
+      "البترول سائل أسود في الصحراء الغربية وسيناء، ومصر تبيعه للخارج.",
+      "الغاز الطبيعي للطهي والتدفئة والكهرباء.",
+      "الذهب في الصحراء الشرقية، والحديد يُصنع منه الصلب.",
+      "معادن التربة تساعد النبات على النمو."
+     ],
+     "page": "ص 62–63"
+    },
+    {
+     "t": "note",
+     "kicker": "السد العالي",
+     "title": "مشروع وطني",
+     "lines": [
+      "سد ضخم على النيل في أسوان، وبحيرة ناصر خلفه.",
+      "بُني بين 1960 و1970 وافتُتح سنة 1970.",
+      "يمنع الفيضان ويحفظ الماء، ويوفر الري للزراعة، ويرسل الكهرباء."
+     ],
+     "page": "ص 67"
+    }
+   ]
+  },
+  "p6:english:1:u5:rev": {
+   "id": "rev",
+   "unit": "u5",
+   "title": "مراجعة الوحدة 5: Made in Egypt",
+   "unitAr": "الوحدة 5",
+   "en": "",
+   "pages": "ص 69",
+   "source": "book",
+   "review": "approved",
+   "steps": [
+    {
+     "t": "cover",
+     "kicker": "الوحدة 5 · مراجعة نهائية",
+     "title": "Made in Egypt",
+     "line": "السفر والماضي البسيط ومشروعات مصر",
+     "meta": "مراجعة مركزة · 5 دروس",
+     "page": "ص 69"
+    },
+    {
+     "t": "note",
+     "kicker": "كلمات السفر",
+     "title": "قبل الرحلة",
+     "lines": [
+      "⁦passport⁩ جواز السفر، ⁦luggage⁩ الأمتعة، ⁦souvenir⁩ تذكار.",
+      "⁦book⁩ يحجز، ⁦pack⁩ يحزم، ⁦board⁩ يستقل الطائرة، ⁦fly⁩ يسافر جوًا.",
+      "⁦brochure⁩ كتيب تعريفي، ⁦exhibition⁩ معرض، ⁦travel plan⁩ خطة الرحلة، ⁦information desk⁩ مكتب الاستعلامات، ⁦guided tour⁩ جولة بمرشد."
+     ],
+     "page": "ص 70–72"
+    },
+    {
+     "t": "note",
+     "kicker": "Al Galala",
+     "title": "مدينة فوق السحاب",
+     "lines": [
+      "مدينة حديثة على هضبة الجلالة قرب العين السخنة، وليست على البحر المتوسط.",
+      "خطة قومية سنة 2015 لتقليل التزاحم في المدن القديمة.",
+      "من المدن الذكية: فنادق وشواطئ وتلفريك وجامعة الجلالة.",
+      "الهضبة كانت خالية وأصبحت مليئة بالحياة، والحكومة تخطط لمساكن وحدائق ومواصلات."
+     ],
+     "page": "ص 73–74"
+    },
+    {
+     "t": "note",
+     "kicker": "قاعدة",
+     "title": "Past Simple",
+     "lines": [
+      "لأفعال انتهت في الماضي: ⁦visited, saw, had⁩.",
+      "المنتظم: ⁦-ed / -d / -ied⁩: ⁦played, smiled, cried⁩.",
+      "الشاذ: ⁦go→went, eat→ate, buy→bought⁩.",
+      "النفي: ⁦didn't + مصدر⁩: ⁦Noha didn't clean the house.⁩",
+      "السؤال: ⁦Did + فاعل + مصدر⁩، ومع ⁦be⁩ نستخدم ⁦was/were⁩ بلا ⁦did⁩."
+     ],
+     "page": "ص 75"
+    },
+    {
+     "t": "note",
+     "kicker": "نطق",
+     "title": "-ed بثلاثة أصوات",
+     "lines": [
+      "/t/ بعد الأصوات المهموسة مثل p, k, f, s, ch, sh: ⁦watched, kissed⁩.",
+      "/d/ بعد الحروف المتحركة والأصوات المجهورة: ⁦played, cleaned⁩.",
+      "/ɪd/ بعد t أو d: ⁦wanted, needed⁩."
+     ],
+     "page": "ص 78"
+    },
+    {
+     "t": "note",
+     "kicker": "القصة والمشروع",
+     "title": "حزمة الأعواد وبنبان",
+     "lines": [
+      "⁦The Bundle of Sticks⁩: أب فلاح وثلاثة أبناء متشاجرين، والحزمة لا تُكسر بينما العود الواحد يُكسر.",
+      "⁦unite⁩ يتحد، ⁦wisdom⁩ حكمة، ⁦bundle⁩ حزمة.",
+      "⁦Benban Solar Park⁩ قرب أسوان، بُني 2018–2019، أكثر من 6 ملايين لوح، ووفر آلاف الوظائف.",
+      "⁦fact⁩ حقيقة يمكن التحقق منها، و⁦opinion⁩ رأي فيه ⁦I believe⁩."
+     ],
+     "page": "ص 76–80"
+    }
+   ]
+  },
+  "p6:english:1:u6:rev": {
+   "id": "rev",
+   "unit": "u6",
+   "title": "مراجعة الوحدة 6: The Water Savers",
+   "unitAr": "الوحدة 6",
+   "en": "",
+   "pages": "ص 84",
+   "source": "book",
+   "review": "approved",
+   "steps": [
+    {
+     "t": "cover",
+     "kicker": "الوحدة 6 · مراجعة نهائية",
+     "title": "The Water Savers",
+     "line": "توفير المياه وقواعد المراجعة",
+     "meta": "مراجعة مركزة · 5 دروس",
+     "page": "ص 84"
+    },
+    {
+     "t": "note",
+     "kicker": "كلمات الماء",
+     "title": "مفردات الوحدة",
+     "lines": [
+      "⁦dripping⁩ ينزل في قطرات صغيرة، ⁦leak⁩ تسريب، ⁦leaky⁩ به ثقوب أو شقوق.",
+      "⁦overflow⁩ يفيض عن الحافة، ⁦puddles⁩ برك صغيرة، ⁦hose⁩ خرطوم، ⁦tap⁩ صنبور.",
+      "⁦precious⁩ ثمين يجب حمايته، ⁦resources⁩ موارد طبيعية نستخدمها.",
+      "⁦cheerful⁩ مرح ومتفائل، ⁦fix⁩ يصلح، ⁦spread⁩ ينتشر، ⁦curious⁩ يحب المعرفة."
+     ],
+     "page": "ص 86–87"
+    },
+    {
+     "t": "note",
+     "kicker": "القصة",
+     "title": "ملخص سريع",
+     "lines": [
+      "ثلاثة أصدقاء لاحظوا صنبورًا يقطر وأنبوبًا مكسورًا وبرك ماء في المدرسة.",
+      "قالت المعلمة: ⁦That's a wonderful idea. Go for it.⁩",
+      "Noor كتبت في دفتر، وAhmed صوّر بالتابلت، وFarida صنعت بوسترات مبهجة.",
+      "تحدثوا مع عامل المدرسة Mr. Youssef، وواجهوا سخرية زميل فأجابت Noor: ⁦Because water is life.⁩",
+      "انتشرت الرسالة، ومُنحوا شهادات، وأصبحت الفصول تتنافس في ⁦mini-challenges⁩."
+     ],
+     "page": "ص 88–90"
+    },
+    {
+     "t": "note",
+     "kicker": "قاعدة",
+     "title": "must / mustn't / should / shouldn't",
+     "lines": [
+      "⁦must⁩ للواجب المهم: ⁦You must drink plenty of water.⁩",
+      "⁦mustn't⁩ لغير المسموح: ⁦You mustn't touch the statues.⁩",
+      "⁦should⁩ للنصيحة: ⁦We should recycle plastic bottles.⁩",
+      "⁦shouldn't⁩ لما ليس فكرة جيدة: ⁦We shouldn't throw rubbish in the street.⁩"
+     ],
+     "page": "ص 95"
+    },
+    {
+     "t": "note",
+     "kicker": "قاعدة",
+     "title": "Past Simple في المراجعة",
+     "lines": [
+      "⁦We visited Al Galala last year.⁩",
+      "⁦She saw the gardens.⁩ و⁦I enjoyed the trip.⁩",
+      "النفي: ⁦My friend didn't go to the museum.⁩",
+      "كلمات الصندوق: ⁦Ancient, wrapped, decorate, mountains⁩."
+     ],
+     "page": "ص 95"
+    },
+    {
+     "t": "note",
+     "kicker": "الكتابة",
+     "title": "جمل عن توفير الماء",
+     "lines": [
+      "اكتب 3-4 جمل: ماذا لاحظت، ماذا فعلت، وماذا طلبت من الآخرين.",
+      "البوستر: عنوان قصير + شعار مثل ⁦Every drop counts⁩ + رسم واضح.",
+      "راجع الهجاء وعلامات الترقيم قبل التسليم."
+     ],
+     "page": "ص 92–93"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "id": "p6-english-1-vetted-u1-l1-01",
+   "type": "mcq",
+   "prompt": "We … souvenirs from Khan El Khalili.",
+   "options": [
+    "buy",
+    "play",
+    "make",
+    "visit"
+   ],
+   "answer": 0,
+   "explain": "We use “buy” for things we get by paying for them.",
+   "unit": "u1",
+   "lesson": "l1",
+   "page": "ص 8",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l1-02",
+   "type": "mcq",
+   "prompt": "Carpenters … furniture in Damietta.",
+   "options": [
+    "play",
+    "make",
+    "visit",
+    "buy"
+   ],
+   "answer": 1,
+   "explain": "Carpenters make furniture, such as chairs and tables.",
+   "unit": "u1",
+   "lesson": "l1",
+   "page": "ص 8",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l1-03",
+   "type": "mcq",
+   "prompt": "Tourists come to Egypt to … the ancient sites.",
+   "options": [
+    "make",
+    "buy",
+    "visit",
+    "play"
+   ],
+   "answer": 2,
+   "explain": "“Visit” means to go to a place.",
+   "unit": "u1",
+   "lesson": "l1",
+   "page": "ص 8",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l2-01",
+   "type": "mcq",
+   "prompt": "Where is Ras Mohamed National Park?",
+   "options": [
+    "In the Nile Delta.",
+    "In the north of Sinai.",
+    "In central Cairo.",
+    "In the south of Sinai."
+   ],
+   "answer": 3,
+   "explain": "The text places the park in the south of Sinai.",
+   "unit": "u1",
+   "lesson": "l2",
+   "page": "ص 11",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l2-02",
+   "type": "mcq",
+   "prompt": "Why should visitors follow the rules at Ras Mohamed?",
+   "options": [
+    "To keep the park clean and safe.",
+    "To turn the park into a town.",
+    "To make the fish leave the park.",
+    "To stop the mangrove trees from growing."
+   ],
+   "answer": 0,
+   "explain": "The rules help protect the land, sea, and animals.",
+   "unit": "u1",
+   "lesson": "l2",
+   "page": "ص 11",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l2-03",
+   "type": "mcq",
+   "prompt": "The Red Sea … many colorful fish.",
+   "options": [
+    "to contain",
+    "contains",
+    "containing",
+    "contain"
+   ],
+   "answer": 1,
+   "explain": "“The Red Sea” is singular, so add -s: “contains”.",
+   "unit": "u1",
+   "lesson": "l2",
+   "page": "ص 13",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l3-01",
+   "type": "mcq",
+   "prompt": "What are looms used for?",
+   "options": [
+    "Cutting wood.",
+    "Catching fish.",
+    "Making cloth or carpets.",
+    "Taking photos."
+   ],
+   "answer": 2,
+   "explain": "A loom is a machine for making cloth or carpets.",
+   "unit": "u1",
+   "lesson": "l3",
+   "page": "ص 14",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l3-02",
+   "type": "mcq",
+   "prompt": "What does “accompany” mean?",
+   "options": [
+    "Color cloth or wool.",
+    "Catch fish with a net.",
+    "Weave a carpet.",
+    "Go somewhere with another person."
+   ],
+   "answer": 3,
+   "explain": "When you accompany someone, you go with them.",
+   "unit": "u1",
+   "lesson": "l3",
+   "page": "ص 14",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l3-03",
+   "type": "mcq",
+   "prompt": "Which word ends with the same sound as “stare”?",
+   "options": [
+    "pear",
+    "purse",
+    "nurse",
+    "hammer"
+   ],
+   "answer": 0,
+   "explain": "“Pear” and “stare” have the same ending sound in the lesson.",
+   "unit": "u1",
+   "lesson": "l3",
+   "page": "ص 15",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l4-01",
+   "type": "mcq",
+   "prompt": "In the morning, students sing the national … .",
+   "options": [
+    "line",
+    "anthem",
+    "poem",
+    "song"
+   ],
+   "answer": 1,
+   "explain": "The expression in the lesson is “the national anthem”.",
+   "unit": "u1",
+   "lesson": "l4",
+   "page": "ص 17",
+   "marks": 1,
+   "diff": "easy",
+   "src": "book",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l4-02",
+   "type": "mcq",
+   "prompt": "Which greeting is informal and suitable for an email to a friend?",
+   "options": [
+    "Yours faithfully,",
+    "Dear Sir or Madam,",
+    "Hi, Salma!",
+    "To whom it may concern,"
+   ],
+   "answer": 2,
+   "explain": "“Hi” is an informal greeting you can use with a friend.",
+   "unit": "u1",
+   "lesson": "l4",
+   "page": "ص 17",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l4-03",
+   "type": "mcq",
+   "prompt": "Which tense does the tip recommend for writing about a typical school day?",
+   "options": [
+    "Present continuous.",
+    "Future simple.",
+    "Past simple.",
+    "Present simple."
+   ],
+   "answer": 3,
+   "explain": "Use the present simple to describe habits and routines.",
+   "unit": "u1",
+   "lesson": "l4",
+   "page": "ص 17",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l5-01",
+   "type": "mcq",
+   "prompt": "What belongs at the top of the poster about a governorate?",
+   "options": [
+    "The main header.",
+    "A sign-off.",
+    "An email address.",
+    "The detailed description."
+   ],
+   "answer": 0,
+   "explain": "The main header tells readers what the poster is about.",
+   "unit": "u1",
+   "lesson": "l5",
+   "page": "ص 18",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l5-02",
+   "type": "mcq",
+   "prompt": "My sister … volleyball with her school team.",
+   "options": [
+    "play",
+    "plays",
+    "playing",
+    "to play"
+   ],
+   "answer": 1,
+   "explain": "“My sister” is singular, so the present simple form is “plays”.",
+   "unit": "u1",
+   "lesson": "l5",
+   "page": "ص 19",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u1-l5-03",
+   "type": "mcq",
+   "prompt": "Ahmed … vegetables, but he eats fruit.",
+   "options": [
+    "do not like",
+    "does not likes",
+    "does not like",
+    "not likes"
+   ],
+   "answer": 2,
+   "explain": "Use “does not” with “he”, then the base form “like”.",
+   "unit": "u1",
+   "lesson": "l5",
+   "page": "ص 19",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l1-01",
+   "type": "mcq",
+   "prompt": "What do plants need to grow well, according to Grandpa?",
+   "options": [
+    "Rain and insects",
+    "Soil and flowers",
+    "Shade and wind",
+    "Water, sunlight, and care"
+   ],
+   "answer": 3,
+   "explain": "Grandpa says plants need water, sunlight, and care.",
+   "unit": "u2",
+   "lesson": "l1",
+   "page": "ص 23",
+   "marks": 1,
+   "diff": "easy",
+   "src": "book",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l1-02",
+   "type": "mcq",
+   "prompt": "What kind of herbs does Grandpa grow?",
+   "options": [
+    "Parsley, mint, and basil",
+    "Basil, rose, and thyme",
+    "Thyme, mint, and sage",
+    "Lavender, ginger, and mint"
+   ],
+   "answer": 0,
+   "explain": "Grandpa names parsley, mint, and basil.",
+   "unit": "u2",
+   "lesson": "l1",
+   "page": "ص 23",
+   "marks": 1,
+   "diff": "easy",
+   "src": "book",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l1-03",
+   "type": "mcq",
+   "prompt": "Why is the boy in the example pulling out weeds?",
+   "options": [
+    "They are the vegetables he wants to grow.",
+    "They can harm the plants.",
+    "They make the soil too dry every time.",
+    "He wants to plant more weeds."
+   ],
+   "answer": 1,
+   "explain": "The example says weeds can be harmful to plants.",
+   "unit": "u2",
+   "lesson": "l1",
+   "page": "ص 23",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l2-01",
+   "type": "mcq",
+   "prompt": "In Youssef’s email, which city is windy and rainy?",
+   "options": [
+    "Cairo.",
+    "Aswan.",
+    "Alexandria.",
+    "Giza."
+   ],
+   "answer": 2,
+   "explain": "Youssef describes Alexandria as windy and rainy.",
+   "unit": "u2",
+   "lesson": "l2",
+   "page": "ص 24",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l2-02",
+   "type": "mcq",
+   "prompt": "Maged … tennis in the club now.",
+   "options": [
+    "are playing",
+    "play",
+    "played",
+    "is playing"
+   ],
+   "answer": 3,
+   "explain": "For an action happening now, use “is” plus the -ing form with “Maged”.",
+   "unit": "u2",
+   "lesson": "l2",
+   "page": "ص 26",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l2-03",
+   "type": "mcq",
+   "prompt": "Which question matches “Malik is watching a football match now”?",
+   "options": [
+    "Is Malik watching a football match now?",
+    "Does Malik watching a football match now?",
+    "Are Malik watching a football match now?",
+    "Malik is watch a football match now?"
+   ],
+   "answer": 0,
+   "explain": "Move “is” before “Malik” to make the question.",
+   "unit": "u2",
+   "lesson": "l2",
+   "page": "ص 26",
+   "marks": 1,
+   "diff": "hard",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l3-01",
+   "type": "mcq",
+   "prompt": "Which direction does the Nile flow through Egypt, according to the reading?",
+   "options": [
+    "From west to east.",
+    "From south to north.",
+    "From east to west.",
+    "From north to south."
+   ],
+   "answer": 1,
+   "explain": "The reading says it flows through Egypt from south to north.",
+   "unit": "u2",
+   "lesson": "l3",
+   "page": "ص 28",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l3-02",
+   "type": "mcq",
+   "prompt": "Which pair does the reading identify as fish in the Nile?",
+   "options": [
+    "Herons and ducks.",
+    "Kingfishers and herons.",
+    "Nile perch and tilapia.",
+    "Crocodiles and ducks."
+   ],
+   "answer": 2,
+   "explain": "Nile perch and tilapia are fish. Herons, ducks, and kingfishers are birds.",
+   "unit": "u2",
+   "lesson": "l3",
+   "page": "ص 28",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l3-03",
+   "type": "mcq",
+   "prompt": "Which word has the short sound heard in “sit”?",
+   "options": [
+    "bed",
+    "red",
+    "desk",
+    "milk"
+   ],
+   "answer": 3,
+   "explain": "The vowel in “milk” is the same short sound as in “sit”.",
+   "unit": "u2",
+   "lesson": "l3",
+   "page": "ص 30",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l4-01",
+   "type": "mcq",
+   "prompt": "What are you looking for when you skim a text?",
+   "options": [
+    "The main idea.",
+    "The number of letters in every sentence.",
+    "The spelling of every word.",
+    "Every comma."
+   ],
+   "answer": 0,
+   "explain": "Skimming means reading quickly to get the main idea.",
+   "unit": "u2",
+   "lesson": "l4",
+   "page": "ص 32",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l4-02",
+   "type": "mcq",
+   "prompt": "Which words help readers follow the order of events in a story?",
+   "options": [
+    "is, am, are",
+    "first, next, finally",
+    "never, often, always",
+    "who, where, what"
+   ],
+   "answer": 1,
+   "explain": "“First”, “next”, and “finally” show which event comes when.",
+   "unit": "u2",
+   "lesson": "l4",
+   "page": "ص 33",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l4-03",
+   "type": "mcq",
+   "prompt": "Which pair should a short story about a trip include, according to the checklist and tips?",
+   "options": [
+    "A shopping list and a price list.",
+    "Two different signatures.",
+    "A problem and a solution.",
+    "Two email addresses."
+   ],
+   "answer": 2,
+   "explain": "A good story can show what went wrong and how the characters solved it.",
+   "unit": "u2",
+   "lesson": "l4",
+   "page": "ص 33",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l5-01",
+   "type": "mcq",
+   "prompt": "For “My Egyptian Wildlife Snapshot”, what should you choose for the fact card?",
+   "options": [
+    "Three school subjects.",
+    "Two jobs in the city.",
+    "One building from another country.",
+    "One animal or plant from Egypt."
+   ],
+   "answer": 3,
+   "explain": "The fact card is about one Egyptian animal or plant.",
+   "unit": "u2",
+   "lesson": "l5",
+   "page": "ص 34",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l5-02",
+   "type": "mcq",
+   "prompt": "Which question helps you write about the place where your animal lives?",
+   "options": [
+    "Where does it live?",
+    "What time does school start?",
+    "How do you spell your name?",
+    "How many cards did you buy?"
+   ],
+   "answer": 0,
+   "explain": "The project asks for the animal’s home, such as a desert, sea, or river.",
+   "unit": "u2",
+   "lesson": "l5",
+   "page": "ص 34",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u2-l5-03",
+   "type": "mcq",
+   "prompt": "In the Quick Review, what kind of skeletons did the class see at Wadi El-Hitan?",
+   "options": [
+    "Dinosaur skeletons.",
+    "Whale skeletons.",
+    "Crocodile skeletons.",
+    "Camel skeletons."
+   ],
+   "answer": 1,
+   "explain": "The class saw whale skeletons in the sand at the Valley of the Whales.",
+   "unit": "u2",
+   "lesson": "l5",
+   "page": "ص 35",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l1-01",
+   "type": "mcq",
+   "prompt": "What does “emergency” mean?",
+   "options": [
+    "A regular school break.",
+    "A vehicle used for travel.",
+    "A sudden situation that needs quick help.",
+    "A group of people living together."
+   ],
+   "answer": 2,
+   "explain": "An emergency is a sudden problem that needs help quickly.",
+   "unit": "u3",
+   "lesson": "l1",
+   "page": "ص 37",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l1-02",
+   "type": "mcq",
+   "prompt": "Which of these are examples of vehicles?",
+   "options": [
+    "Pens, books, and bags.",
+    "Houses, schools, and shops.",
+    "Coats, shirts, and shoes.",
+    "Cars, buses, and bikes."
+   ],
+   "answer": 3,
+   "explain": "Vehicles are things people use to travel, such as cars, buses, and bikes.",
+   "unit": "u3",
+   "lesson": "l1",
+   "page": "ص 37",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l1-03",
+   "type": "mcq",
+   "prompt": "What does “research” mean in this lesson?",
+   "options": [
+    "Look for information to learn more.",
+    "Repair a broken bicycle.",
+    "Deliver a parcel to a house.",
+    "Control the traffic on a road."
+   ],
+   "answer": 0,
+   "explain": "When you research a topic, you look for information about it.",
+   "unit": "u3",
+   "lesson": "l1",
+   "page": "ص 37",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l2-01",
+   "type": "mcq",
+   "prompt": "I … bring some garbage bags.",
+   "options": [
+    "can to",
+    "can",
+    "able",
+    "am can"
+   ],
+   "answer": 1,
+   "explain": "Use “can” directly before the base verb: “can bring”.",
+   "unit": "u3",
+   "lesson": "l2",
+   "page": "ص 41",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l2-02",
+   "type": "mcq",
+   "prompt": "She … to speak with the traffic officer.",
+   "options": [
+    "are able",
+    "can able",
+    "is able",
+    "can"
+   ],
+   "answer": 2,
+   "explain": "The pattern is “is able to” followed by the base verb.",
+   "unit": "u3",
+   "lesson": "l2",
+   "page": "ص 41",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l2-03",
+   "type": "mcq",
+   "prompt": "Which is the correct order: clean / room / Can / the / today / they?",
+   "options": [
+    "Can clean they the room today?",
+    "They can cleaning the room today?",
+    "Can they to clean the room today?",
+    "Can they clean the room today?"
+   ],
+   "answer": 3,
+   "explain": "Start a question with “Can”, then the subject “they”, then “clean”.",
+   "unit": "u3",
+   "lesson": "l2",
+   "page": "ص 41",
+   "marks": 1,
+   "diff": "hard",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l3-01",
+   "type": "mcq",
+   "prompt": "In “The Proud Rose”, what made the rose’s petals dry and weak?",
+   "options": [
+    "A hotter, drier summer than usual.",
+    "A bird that pulled off the petals.",
+    "A cold winter storm.",
+    "A flood that covered the desert."
+   ],
+   "answer": 0,
+   "explain": "The hot summer dried the desert and left the rose thirsty.",
+   "unit": "u3",
+   "lesson": "l3",
+   "page": "ص 43",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l3-02",
+   "type": "mcq",
+   "prompt": "How did the cactus help the rose?",
+   "options": [
+    "He moved her to another garden.",
+    "He shared his water with her.",
+    "He asked the bird to take her away.",
+    "He gave her new petals."
+   ],
+   "answer": 1,
+   "explain": "The cactus kindly shared the water stored inside him.",
+   "unit": "u3",
+   "lesson": "l3",
+   "page": "ص 43",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l3-03",
+   "type": "mcq",
+   "prompt": "Which lesson does the rose learn at the end?",
+   "options": [
+    "The most beautiful plant is always the best.",
+    "If you are thirsty, ignore the problem.",
+    "Do not judge others by how they look.",
+    "Never ask anyone for help."
+   ],
+   "answer": 2,
+   "explain": "The rose stops judging others by their appearance after the cactus helps her.",
+   "unit": "u3",
+   "lesson": "l3",
+   "page": "ص 43",
+   "marks": 1,
+   "diff": "hard",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l4-01",
+   "type": "mcq",
+   "prompt": "Where did Dr. Mostafa El-Sayed study before going to the United States?",
+   "options": [
+    "Galala University.",
+    "A school in the United States.",
+    "A university in another country.",
+    "Ain Shams University."
+   ],
+   "answer": 3,
+   "explain": "The biography names Ain Shams University in Cairo.",
+   "unit": "u3",
+   "lesson": "l4",
+   "page": "ص 46",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l4-02",
+   "type": "mcq",
+   "prompt": "What does “nanoscience” study, according to the biography?",
+   "options": [
+    "Very tiny things.",
+    "Only large animals.",
+    "Ancient pyramids.",
+    "Only stars and planets."
+   ],
+   "answer": 0,
+   "explain": "Nanoscience studies things much smaller than a human hair.",
+   "unit": "u3",
+   "lesson": "l4",
+   "page": "ص 46",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l4-03",
+   "type": "mcq",
+   "prompt": "Which award does the biography say Dr. El-Sayed received?",
+   "options": [
+    "A prize for writing a novel.",
+    "The U.S. National Medal of Science.",
+    "An Olympic gold medal.",
+    "A medal for designing a museum."
+   ],
+   "answer": 1,
+   "explain": "The U.S. National Medal of Science is named in the text.",
+   "unit": "u3",
+   "lesson": "l4",
+   "page": "ص 46",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l5-01",
+   "type": "mcq",
+   "prompt": "Which action does the food-waste poster list as a solution?",
+   "options": [
+    "Throw away leftover food.",
+    "Ignore how much food gets wasted.",
+    "Plan meals.",
+    "Make more food than people eat."
+   ],
+   "answer": 2,
+   "explain": "Planning meals helps people avoid making too much food.",
+   "unit": "u3",
+   "lesson": "l5",
+   "page": "ص 48",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l5-02",
+   "type": "mcq",
+   "prompt": "Which statement gives a cause of food waste, not an effect?",
+   "options": [
+    "Good food is thrown away.",
+    "More garbage can cause more pollution.",
+    "Wasting food wastes money and water.",
+    "People make more food than they eat."
+   ],
+   "answer": 3,
+   "explain": "Making too much food is one reason that food gets wasted.",
+   "unit": "u3",
+   "lesson": "l5",
+   "page": "ص 48",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-l5-03",
+   "type": "mcq",
+   "prompt": "Which set of sub-headings best follows the project example?",
+   "options": [
+    "Causes, Effects, Solutions.",
+    "Greeting, Email Address, Signature.",
+    "Weather, Clothes, Favorite Games.",
+    "Beginning, Middle, End."
+   ],
+   "answer": 0,
+   "explain": "The example sorts information into what causes the problem, what it does, and how to solve it.",
+   "unit": "u3",
+   "lesson": "l5",
+   "page": "ص 48",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-rev1-01",
+   "type": "mcq",
+   "prompt": "Which job matches “Makes clothes”?",
+   "options": [
+    "architect",
+    "tailor",
+    "mechanic",
+    "traffic officer"
+   ],
+   "answer": 1,
+   "explain": "A tailor makes clothes.",
+   "unit": "u3",
+   "lesson": "rev1",
+   "page": "ص 50",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-rev1-02",
+   "type": "mcq",
+   "prompt": "We … to the radio at the moment.",
+   "options": [
+    "does not listen",
+    "is not listening",
+    "are not listening",
+    "am not listening"
+   ],
+   "answer": 2,
+   "explain": "Use “are not” with “we” and “listening” for an action now.",
+   "unit": "u3",
+   "lesson": "rev1",
+   "page": "ص 51",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u3-rev1-03",
+   "type": "mcq",
+   "prompt": "What does Ali tell his friends to recycle?",
+   "options": [
+    "Food and plants.",
+    "Old furniture and rocks.",
+    "Toys and clothes.",
+    "Paper and bottles."
+   ],
+   "answer": 3,
+   "explain": "Ali asks his friends to recycle paper and bottles.",
+   "unit": "u3",
+   "lesson": "rev1",
+   "page": "ص 52",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l1-01",
+   "type": "mcq",
+   "prompt": "What does “ancient” mean?",
+   "options": [
+    "Very old; from a long time ago.",
+    "Covered with cloth.",
+    "Made to look beautiful.",
+    "From recent times; not old."
+   ],
+   "answer": 0,
+   "explain": "“Ancient” describes something from a very long time ago.",
+   "unit": "u4",
+   "lesson": "l1",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l1-02",
+   "type": "mcq",
+   "prompt": "Which word means “to make something look nice or beautiful”?",
+   "options": [
+    "survive",
+    "decorate",
+    "build",
+    "wrap"
+   ],
+   "answer": 1,
+   "explain": "When you decorate something, you make it look nicer.",
+   "unit": "u4",
+   "lesson": "l1",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l1-03",
+   "type": "mcq",
+   "prompt": "Which word means “to continue to exist for a long time”?",
+   "options": [
+    "invent",
+    "decorate",
+    "survive",
+    "wrap"
+   ],
+   "answer": 2,
+   "explain": "To survive means to stay alive or continue to exist.",
+   "unit": "u4",
+   "lesson": "l1",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l2-01",
+   "type": "mcq",
+   "prompt": "Which word shows that something is not allowed?",
+   "options": [
+    "can",
+    "should",
+    "must",
+    "mustn’t"
+   ],
+   "answer": 3,
+   "explain": "Use “mustn’t” for something you are not allowed to do.",
+   "unit": "u4",
+   "lesson": "l2",
+   "page": "ص 60",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l2-02",
+   "type": "mcq",
+   "prompt": "Which sentence gives advice rather than a rule?",
+   "options": [
+    "You should walk to school if it’s close.",
+    "You can walk to school.",
+    "You must turn off the lights.",
+    "You mustn’t throw rubbish on the ground."
+   ],
+   "answer": 0,
+   "explain": "“Should” gives advice. “Must” and “mustn’t” state rules.",
+   "unit": "u4",
+   "lesson": "l2",
+   "page": "ص 60",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l2-03",
+   "type": "mcq",
+   "prompt": "Which sentence uses the right form of the verb after “shouldn’t”?",
+   "options": [
+    "You shouldn’t wasting water.",
+    "You shouldn’t waste water.",
+    "You shouldn’t wastes water.",
+    "You shouldn’t to waste water."
+   ],
+   "answer": 1,
+   "explain": "After “shouldn’t”, use the base form “waste”, without “to”.",
+   "unit": "u4",
+   "lesson": "l2",
+   "page": "ص 60",
+   "marks": 1,
+   "diff": "hard",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l3-01",
+   "type": "mcq",
+   "prompt": "In the reading, which metal is used to make steel?",
+   "options": [
+    "Gold.",
+    "Copper.",
+    "Iron.",
+    "Silver."
+   ],
+   "answer": 2,
+   "explain": "The reading says we use iron to make steel.",
+   "unit": "u4",
+   "lesson": "l3",
+   "page": "ص 62",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l3-02",
+   "type": "mcq",
+   "prompt": "According to the reading, what can natural gas be used for?",
+   "options": [
+    "Writing on papyrus.",
+    "Making glass from sand by hand.",
+    "Growing trees without water.",
+    "Cooking and heating."
+   ],
+   "answer": 3,
+   "explain": "The text gives cooking, heating, and making electricity as uses of natural gas.",
+   "unit": "u4",
+   "lesson": "l3",
+   "page": "ص 62",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l3-03",
+   "type": "mcq",
+   "prompt": "Which word has the long “oo” sound heard in “moon”?",
+   "options": [
+    "spoon",
+    "book",
+    "good",
+    "look"
+   ],
+   "answer": 0,
+   "explain": "“Spoon” and “moon” share the long “oo” sound. The other choices have short “oo”.",
+   "unit": "u4",
+   "lesson": "l3",
+   "page": "ص 64",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l4-01",
+   "type": "mcq",
+   "prompt": "According to Omar’s project, what is glass made from?",
+   "options": [
+    "Wood.",
+    "Sand.",
+    "Wool.",
+    "Paper."
+   ],
+   "answer": 1,
+   "explain": "The project says glass is made from sand.",
+   "unit": "u4",
+   "lesson": "l4",
+   "page": "ص 65",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l4-02",
+   "type": "mcq",
+   "prompt": "Which pair does the reading name as the starting materials for bricks?",
+   "options": [
+    "Wood and cotton.",
+    "Gold and silver.",
+    "Clay and water.",
+    "Sand and paper."
+   ],
+   "answer": 2,
+   "explain": "The passage says people mix clay and water, then dry or bake the bricks.",
+   "unit": "u4",
+   "lesson": "l4",
+   "page": "ص 65",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l4-03",
+   "type": "mcq",
+   "prompt": "How did Omar start his research?",
+   "options": [
+    "He asked people at a bus stop.",
+    "He only watched a television show.",
+    "He made a poster without looking anything up.",
+    "He read a book and searched the internet with his dad."
+   ],
+   "answer": 3,
+   "explain": "Omar read a book and searched the internet with his dad.",
+   "unit": "u4",
+   "lesson": "l4",
+   "page": "ص 65",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l5-01",
+   "type": "mcq",
+   "prompt": "Which large lake does the High Dam hold back?",
+   "options": [
+    "Lake Nasser.",
+    "Lake Manzala.",
+    "The Mediterranean Sea.",
+    "The Red Sea."
+   ],
+   "answer": 0,
+   "explain": "The fact file names Lake Nasser.",
+   "unit": "u4",
+   "lesson": "l5",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l5-02",
+   "type": "mcq",
+   "prompt": "Why was the High Dam built, according to the fact file?",
+   "options": [
+    "To build a museum by the river.",
+    "To solve problems with flooding and drought.",
+    "To stop people from growing crops.",
+    "To move the Nile away from Aswan."
+   ],
+   "answer": 1,
+   "explain": "The dam helps control floods and stores water for dry times.",
+   "unit": "u4",
+   "lesson": "l5",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u4-l5-03",
+   "type": "mcq",
+   "prompt": "What does “irrigation” help farmers do in the fact file?",
+   "options": [
+    "Recycle plastic.",
+    "Build schools.",
+    "Give water to crops.",
+    "Carve statues."
+   ],
+   "answer": 2,
+   "explain": "Irrigation means supplying water to land so crops can grow.",
+   "unit": "u4",
+   "lesson": "l5",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l1-01",
+   "type": "mcq",
+   "prompt": "Which item tells a visitor about a museum?",
+   "options": [
+    "A passport stamp.",
+    "A restaurant meal.",
+    "A suitcase.",
+    "A brochure."
+   ],
+   "answer": 3,
+   "explain": "A brochure gives information about a place you can visit.",
+   "unit": "u5",
+   "lesson": "l1",
+   "page": "ص 71",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l1-02",
+   "type": "mcq",
+   "prompt": "Which sentence tells what an exhibition does?",
+   "options": [
+    "It shows old and special items.",
+    "It tells you how to cook a meal.",
+    "It stores visitors’ clothes.",
+    "It is a place where people sleep."
+   ],
+   "answer": 0,
+   "explain": "An exhibition displays items for people to see.",
+   "unit": "u5",
+   "lesson": "l1",
+   "page": "ص 71",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l1-03",
+   "type": "mcq",
+   "prompt": "Which item is used to enter a different country?",
+   "options": [
+    "An exhibition map.",
+    "A passport.",
+    "A museum brochure.",
+    "A souvenir."
+   ],
+   "answer": 1,
+   "explain": "A passport is a document used to travel between countries.",
+   "unit": "u5",
+   "lesson": "l1",
+   "page": "ص 71",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l2-01",
+   "type": "mcq",
+   "prompt": "Where is Al Galala City built, according to the reading?",
+   "options": [
+    "In the Nile Delta.",
+    "On an island in the Nile.",
+    "On the Al Galala Plateau near Ain Sokhna.",
+    "In the center of Cairo."
+   ],
+   "answer": 2,
+   "explain": "The reading names the Al Galala Plateau near Ain Sokhna.",
+   "unit": "u5",
+   "lesson": "l2",
+   "page": "ص 73",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l2-02",
+   "type": "mcq",
+   "prompt": "Did you … the report yesterday?",
+   "options": [
+    "finished",
+    "finishing",
+    "finishes",
+    "finish"
+   ],
+   "answer": 3,
+   "explain": "After “did”, use the base form “finish”.",
+   "unit": "u5",
+   "lesson": "l2",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l2-03",
+   "type": "mcq",
+   "prompt": "Which sentence gives the negative of “Noha cleaned the house last night”?",
+   "options": [
+    "Noha didn’t clean the house last night.",
+    "Noha didn’t cleaned the house last night.",
+    "Noha wasn’t clean the house last night.",
+    "Noha doesn’t cleaned the house last night."
+   ],
+   "answer": 0,
+   "explain": "Use “didn’t” plus the base form “clean” for the past simple negative.",
+   "unit": "u5",
+   "lesson": "l2",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "hard",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l3-01",
+   "type": "mcq",
+   "prompt": "What does “unite” mean?",
+   "options": [
+    "To walk away.",
+    "To come together.",
+    "To argue loudly.",
+    "To break apart."
+   ],
+   "answer": 1,
+   "explain": "When people unite, they come together.",
+   "unit": "u5",
+   "lesson": "l3",
+   "page": "ص 76",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l3-02",
+   "type": "mcq",
+   "prompt": "What is the “setting” of a story?",
+   "options": [
+    "Its lesson for readers.",
+    "Its final event.",
+    "Its place and time.",
+    "Its people and animals."
+   ],
+   "answer": 2,
+   "explain": "The setting tells us where and when a story happens.",
+   "unit": "u5",
+   "lesson": "l3",
+   "page": "ص 76",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l3-03",
+   "type": "mcq",
+   "prompt": "Which word has an extra syllable because “-ed” is pronounced /ɪd/?",
+   "options": [
+    "cooked",
+    "played",
+    "washed",
+    "wanted"
+   ],
+   "answer": 3,
+   "explain": "“Wanted” ends with /ɪd/, so “want” gains one syllable.",
+   "unit": "u5",
+   "lesson": "l3",
+   "page": "ص 78",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l4-01",
+   "type": "mcq",
+   "prompt": "According to Mariam’s article, where is Benban Solar Park?",
+   "options": [
+    "Near Aswan.",
+    "Near Port Said.",
+    "Near Alexandria.",
+    "In central Cairo."
+   ],
+   "answer": 0,
+   "explain": "Mariam’s article places the solar park near Aswan.",
+   "unit": "u5",
+   "lesson": "l4",
+   "page": "ص 79",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l4-02",
+   "type": "mcq",
+   "prompt": "Which benefit does Mariam connect to using clean energy at Benban?",
+   "options": [
+    "It makes sunlight more expensive.",
+    "It reduces pollution.",
+    "It stops people from learning new skills.",
+    "It closes nearby schools."
+   ],
+   "answer": 1,
+   "explain": "The article says clean energy reduces pollution and keeps the air safer.",
+   "unit": "u5",
+   "lesson": "l4",
+   "page": "ص 79",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l4-03",
+   "type": "mcq",
+   "prompt": "Which statement from the article is Mariam’s opinion about Benban?",
+   "options": [
+    "Egypt is a sunny country.",
+    "The solar park is near Aswan.",
+    "It is a smart and valuable project for Egypt.",
+    "The park uses solar energy."
+   ],
+   "answer": 2,
+   "explain": "“Smart and valuable” tells how Mariam feels about the project.",
+   "unit": "u5",
+   "lesson": "l4",
+   "page": "ص 79",
+   "marks": 1,
+   "diff": "hard",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l5-01",
+   "type": "mcq",
+   "prompt": "What is the Lotus Chalice made of?",
+   "options": [
+    "Wood.",
+    "Paper.",
+    "Iron.",
+    "Alabaster."
+   ],
+   "answer": 3,
+   "explain": "The display board says the chalice is made of alabaster.",
+   "unit": "u5",
+   "lesson": "l5",
+   "page": "ص 81",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l5-02",
+   "type": "mcq",
+   "prompt": "Where was the Lotus Chalice found?",
+   "options": [
+    "In King Tutankhamun’s tomb.",
+    "Inside the High Dam.",
+    "On the Al Galala Plateau.",
+    "In a modern school."
+   ],
+   "answer": 0,
+   "explain": "It was found in the tomb, even though it is now on display in a museum.",
+   "unit": "u5",
+   "lesson": "l5",
+   "page": "ص 81",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u5-l5-03",
+   "type": "mcq",
+   "prompt": "What should you put at the top of a display board about an object?",
+   "options": [
+    "The answers from another exercise.",
+    "The object’s name as a title.",
+    "The artist’s phone number.",
+    "A long list of questions."
+   ],
+   "answer": 1,
+   "explain": "The title at the top tells visitors what the object is called.",
+   "unit": "u5",
+   "lesson": "l5",
+   "page": "ص 81",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-l1-01",
+   "type": "mcq",
+   "prompt": "What does “puddle” mean?",
+   "options": [
+    "A pipe that carries water.",
+    "A drop that has not fallen yet.",
+    "A small pool of water on the ground.",
+    "A hallway between classrooms."
+   ],
+   "answer": 2,
+   "explain": "A puddle is the little pool of water left on the ground.",
+   "unit": "u6",
+   "lesson": "l1",
+   "page": "ص 86",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-l1-02",
+   "type": "mcq",
+   "prompt": "In “The Water Savers”, where was the dripping tap at the start of the story?",
+   "options": [
+    "In the school library.",
+    "On the football field.",
+    "Inside the teacher’s office.",
+    "In the school bathroom."
+   ],
+   "answer": 3,
+   "explain": "The friends saw a tap in the school bathroom that kept dripping.",
+   "unit": "u6",
+   "lesson": "l1",
+   "page": "ص 88",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-l1-03",
+   "type": "mcq",
+   "prompt": "Who first calls the group “Water Savers”?",
+   "options": [
+    "Farida.",
+    "Noor.",
+    "Mr. Youssef.",
+    "Ahmed."
+   ],
+   "answer": 0,
+   "explain": "Farida says they can be Water Savers and show that small actions matter.",
+   "unit": "u6",
+   "lesson": "l1",
+   "page": "ص 88",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-l2-01",
+   "type": "mcq",
+   "prompt": "What did Ahmed use to take photos of the water problems?",
+   "options": [
+    "A garden hose.",
+    "His tablet.",
+    "His notebook.",
+    "His colored markers."
+   ],
+   "answer": 1,
+   "explain": "Ahmed used his tablet so he could show the problems later.",
+   "unit": "u6",
+   "lesson": "l2",
+   "page": "ص 89",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-l2-02",
+   "type": "mcq",
+   "prompt": "What did the students watch Mr. Youssef fix?",
+   "options": [
+    "A classroom chair.",
+    "A broken window.",
+    "A leaking sink.",
+    "A school bag."
+   ],
+   "answer": 2,
+   "explain": "Mr. Youssef fixed a leaking sink while the students watched.",
+   "unit": "u6",
+   "lesson": "l2",
+   "page": "ص 89",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-l2-03",
+   "type": "mcq",
+   "prompt": "Farida used … to make posters.",
+   "options": [
+    "cameras",
+    "notebooks",
+    "tablets",
+    "colored markers"
+   ],
+   "answer": 3,
+   "explain": "Farida made the posters with colored markers.",
+   "unit": "u6",
+   "lesson": "l2",
+   "page": "ص 91",
+   "marks": 1,
+   "diff": "easy",
+   "src": "book",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-l3-01",
+   "type": "mcq",
+   "prompt": "What did the head teacher give the three Water Savers?",
+   "options": [
+    "Certificates of achievement.",
+    "School uniforms.",
+    "New tablets.",
+    "A box of markers."
+   ],
+   "answer": 0,
+   "explain": "The certificates recognized the children’s hard work.",
+   "unit": "u6",
+   "lesson": "l3",
+   "page": "ص 90",
+   "marks": 1,
+   "diff": "easy",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-l3-02",
+   "type": "mcq",
+   "prompt": "“Every drop counts!” means “…”.",
+   "options": [
+    "Drops are fun to count",
+    "Even small amounts of water matter",
+    "Rain is coming soon",
+    "Water is only for drinking"
+   ],
+   "answer": 1,
+   "explain": "The slogan means that even a little water is worth saving.",
+   "unit": "u6",
+   "lesson": "l3",
+   "page": "ص 91",
+   "marks": 1,
+   "diff": "medium",
+   "src": "book",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-l3-03",
+   "type": "mcq",
+   "prompt": "Which event happened first in “The Water Savers”?",
+   "options": [
+    "The school started water-saving challenges.",
+    "The friends took photos and made posters.",
+    "The friends saw water leaking in the bathroom.",
+    "The friends talked to Mr. Youssef."
+   ],
+   "answer": 2,
+   "explain": "The friends noticed the leak before they planned and shared their project.",
+   "unit": "u6",
+   "lesson": "l3",
+   "page": "ص 92",
+   "marks": 1,
+   "diff": "hard",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-rev2-01",
+   "type": "mcq",
+   "prompt": "You … touch statues in the museum. Choose the word that means this is not allowed.",
+   "options": [
+    "must",
+    "can",
+    "should",
+    "mustn’t"
+   ],
+   "answer": 3,
+   "explain": "“Mustn’t” tells you that a rule says not to do something.",
+   "unit": "u6",
+   "lesson": "rev2",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-rev2-02",
+   "type": "mcq",
+   "prompt": "My friend … to the museum. Choose the negative past simple form.",
+   "options": [
+    "didn’t go",
+    "doesn’t went",
+    "didn’t went",
+    "not going"
+   ],
+   "answer": 0,
+   "explain": "Use “didn’t” plus “go”, not “went”.",
+   "unit": "u6",
+   "lesson": "rev2",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-vetted-u6-rev2-03",
+   "type": "mcq",
+   "prompt": "What did the children want to help their school do?",
+   "options": [
+    "Start a sports team.",
+    "Use water wisely.",
+    "Build a new office.",
+    "Buy more school books."
+   ],
+   "answer": 1,
+   "explain": "Noor explains that their project will help the school use water wisely.",
+   "unit": "u6",
+   "lesson": "rev2",
+   "page": "ص 96",
+   "marks": 1,
+   "diff": "medium",
+   "src": "ai",
+   "review": "approved",
+   "figure": ""
+  },
+  {
+   "id": "p6-english-1-u1-ll1-a01",
+   "unit": "u1",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "We ______ souvenirs from Khan El Khalili.",
+   "answers": [
+    "buy",
+    "Buy"
+   ],
+   "explain": "ص 8: نشتري الهدايا التذكارية من خان الخليلي، فالفعل buy.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 8",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll1-a02",
+   "unit": "u1",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "Tourists come to Egypt to ______ the ancient sites.",
+   "answers": [
+    "visit",
+    "Visit"
+   ],
+   "explain": "ص 8: visit تعني يزور، وهي المناسبة للأماكن الأثرية.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 8",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll1-a03",
+   "unit": "u1",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "Carpenters ______ furniture in Damietta.",
+   "answers": [
+    "make",
+    "Make"
+   ],
+   "explain": "ص 8: النجارون يصنعون الأثاث، فالفعل make.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 8",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll1-a04",
+   "unit": "u1",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "People who play the violin ______ music.",
+   "options": [
+    "make",
+    "play",
+    "buy",
+    "visit"
+   ],
+   "answer": 1,
+   "explain": "ص 8: play music هي التعبير المستخدم في الدرس.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 8",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll1-a05",
+   "unit": "u1",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "In the evening, Maged's family visit the ______.",
+   "options": [
+    "market",
+    "museum",
+    "school",
+    "beach"
+   ],
+   "answer": 0,
+   "explain": "ص 9: في المساء يزورون السوق.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 9",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a06",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Ras Mohamed National Park is in the ______ of Sinai.",
+   "options": [
+    "north",
+    "east",
+    "west",
+    "south"
+   ],
+   "answer": 3,
+   "explain": "ص 11: النص يذكر أنه في جنوب سيناء.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 11",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a07",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "Ras Mohamed is a protected area.",
+   "answer": true,
+   "explain": "ص 11: النص يقول إنها محمية، فيجب أن يعتني الناس بها.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 11",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a08",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "In Ras Mohamed you can swim, ______ and dive.",
+   "answers": [
+    "snorkel",
+    "Snorkel"
+   ],
+   "explain": "ص 11: swimmers, snorkel and dive.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 11",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a09",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "What are mangrove trees?",
+   "options": [
+    "Fish in the Red Sea",
+    "Birds over the park",
+    "Trees near the beach",
+    "Rocks in the desert"
+   ],
+   "answer": 2,
+   "explain": "ص 11: النص يذكر أشجار المانجروف قرب الشاطئ.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 11",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a10",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Who lives near Ras Mohamed National Park?",
+   "options": [
+    "Fishermen from Cairo",
+    "The local Bedouins",
+    "Tourists from Europe",
+    "Farmers from Aswan"
+   ],
+   "answer": 1,
+   "explain": "ص 11: البدو المحليون يعيشون قريبًا من المحمية.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 11",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a11",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "Visitors learn about nature, marine life and how to protect the ______.",
+   "answers": [
+    "environment",
+    "Environment"
+   ],
+   "explain": "ص 11: protect the environment.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 11",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a12",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "Ras Mohamed is in the north of Sinai.",
+   "answer": false,
+   "explain": "ص 12: خطأ، فهي في جنوب سيناء كما في النص.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 12",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a13",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "You can't see any mountains in Ras Mohamed National Park.",
+   "answer": false,
+   "explain": "ص 11-12: النص يذكر وجود جبال قرب الشاطئ.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 12",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a14",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "Ras Mohamed is a ______ area, so people must care for it.",
+   "answers": [
+    "protected",
+    "Protected"
+   ],
+   "explain": "ص 12: من صندوق الكلمات: protected.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 12",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a15",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "It is important to keep the park ______ .",
+   "answers": [
+    "clean and safe",
+    "Clean and safe",
+    "clean and safe.",
+    "Clean and safe.",
+    "clean & safe",
+    "Clean & safe"
+   ],
+   "explain": "ص 12: من صندوق الكلمات: clean and safe.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 12",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a16",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "People enjoy the quiet and beautiful ______ in Ras Mohamed National Park.",
+   "options": [
+    "culture",
+    "landscapes",
+    "vehicles",
+    "herbs"
+   ],
+   "answer": 1,
+   "explain": "ص 12: landscapes هي الكلمة المناسبة من الصندوق.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 12",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a17",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Ras Mohamed is full of animals, plants and colorful ______ under its sea.",
+   "options": [
+    "coral reefs",
+    "deserts",
+    "looms",
+    "temples"
+   ],
+   "answer": 0,
+   "explain": "ص 12: coral reefs هي الكلمة المناسبة من الصندوق.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 12",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a18",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "We use the present simple to talk about ______.",
+   "options": [
+    "actions happening now",
+    "habits and routines",
+    "the past",
+    "future plans"
+   ],
+   "answer": 1,
+   "explain": "ص 13: نستخدم المضارع البسيط للعادات والروتين.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 13",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a19",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "The park ______ many kinds of animals and plants.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "to have"
+   ],
+   "answer": 0,
+   "explain": "ص 13: The park مفرد، فنستخدم has.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 13",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a20",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "She always ______ photos of nature.",
+   "options": [
+    "take",
+    "takes",
+    "taking",
+    "took"
+   ],
+   "answer": 1,
+   "explain": "ص 13: مع she نضيف s للفعل: takes.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 13",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a21",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Bedouins ______ near Ras Mohamed.",
+   "options": [
+    "live",
+    "lives",
+    "living",
+    "is living"
+   ],
+   "answer": 0,
+   "explain": "ص 13: Bedouins جمع، فالفعل live بلا s.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 13",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a22",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "The Red Sea ______ many colorful fish.",
+   "options": [
+    "contain",
+    "contains",
+    "containing",
+    "to contain"
+   ],
+   "answer": 1,
+   "explain": "ص 13: The Red Sea مفرد، فالفعل contains.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 13",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a23",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "My uncle ______ (travel) to a different country every year.",
+   "answers": [
+    "travels",
+    "Travels"
+   ],
+   "explain": "ص 13: المضارع البسيط مع مفرد غائب: travels.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 13",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll2-a24",
+   "unit": "u1",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "She ______ (don't) study in the afternoon.",
+   "answers": [
+    "doesn't",
+    "Doesn't",
+    "does not",
+    "Does not"
+   ],
+   "explain": "ص 13: مع she نستخدم doesn't.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 13",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll3-a25",
+   "unit": "u1",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "looms are ______.",
+   "options": [
+    "tools for catching fish",
+    "liquids for colouring cloth",
+    "machines for making cloth or carpets",
+    "boats used on the Nile"
+   ],
+   "answer": 2,
+   "explain": "ص 14: looms = machines for making cloth or carpets.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 14",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll3-a26",
+   "unit": "u1",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "To dye means ______.",
+   "options": [
+    "to colour cloth or wool using a special liquid",
+    "to catch fish with a net",
+    "to go somewhere with another person",
+    "to harvest crops"
+   ],
+   "answer": 0,
+   "explain": "ص 14: dye = to colour cloth or wool using a special liquid.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 14",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll3-a27",
+   "unit": "u1",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "To accompany someone means ______.",
+   "options": [
+    "to work on a loom",
+    "to go somewhere with another person",
+    "to sell fish in the market",
+    "to make furniture"
+   ],
+   "answer": 1,
+   "explain": "ص 14: accompany = to go somewhere with another person.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 14",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll3-a28",
+   "unit": "u1",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "In Amina's village, people are ______ .",
+   "answers": [
+    "fishermen",
+    "Fishermen"
+   ],
+   "explain": "ص 14: من صندوق الكلمات: fishermen.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 14",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll3-a29",
+   "unit": "u1",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "In Omar's village, people fish using small ______ .",
+   "answers": [
+    "fishing nets",
+    "Fishing nets"
+   ],
+   "explain": "ص 14: fishing nets.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 14",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll3-a30",
+   "unit": "u1",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "Farmers in Salma's village ______ the crops.",
+   "answers": [
+    "harvest",
+    "Harvest"
+   ],
+   "explain": "ص 14: harvest = يحصدون.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 14",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u1-ll3-a31",
+   "unit": "u1",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "Hassan's family ______ wool and weaves it on looms.",
+   "answers": [
+    "spins",
+    "Spins"
+   ],
+   "explain": "ص 14: spins wool = يغزل الصوف.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 14",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll1-a01",
+   "unit": "u2",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "Since ancient times, people used olives to make ______ .",
+   "answers": [
+    "oil",
+    "Oil"
+   ],
+   "explain": "ص 22: من صندوق الكلمات: oil.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 22",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll1-a02",
+   "unit": "u2",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "In Egypt, people use ______ like basil in cooking.",
+   "answers": [
+    "herbs",
+    "Herbs"
+   ],
+   "explain": "ص 22: herbs = أعشاب مثل الريحان.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 22",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll1-a03",
+   "unit": "u2",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Every morning, I ______ out the weeds from the garden.",
+   "options": [
+    "pull",
+    "check",
+    "take",
+    "grow"
+   ],
+   "answer": 0,
+   "explain": "ص 22: pull out the weeds هي التعبير الصحيح.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 22",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll1-a04",
+   "unit": "u2",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "We help my grandpa ______ for the plants in his garden.",
+   "options": [
+    "grow",
+    "pull",
+    "care",
+    "water"
+   ],
+   "answer": 2,
+   "explain": "ص 22: care for = يعتني بـ.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 22",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll1-a05",
+   "unit": "u2",
+   "lesson": "l1",
+   "type": "tf",
+   "prompt": "Pulling out weeds is important because weeds can be harmful to the plants.",
+   "answer": true,
+   "explain": "ص 23: مثال الدرس يذكر أن الأعشاب الضارة تضر النباتات.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 23",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll1-a07",
+   "unit": "u2",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "What does Laila's dad drink in the evening?",
+   "options": [
+    "Jasmine tea",
+    "Guava juice",
+    "Mint tea",
+    "Hibiscus juice"
+   ],
+   "answer": 2,
+   "explain": "ص 23: يشرب الشاي بالنعناع.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 23",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll1-a08",
+   "unit": "u2",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "What is hibiscus used for in the family?",
+   "options": [
+    "As decoration only",
+    "To make a tasty drink",
+    "To feed animals",
+    "As a fertilizer"
+   ],
+   "answer": 1,
+   "explain": "ص 23: يستخدم لعمل مشروب لذيذ.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 23",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll2-a09",
+   "unit": "u2",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "The weather in Cairo is rainy and windy.",
+   "answer": false,
+   "explain": "ص 24-25: القاهرة دافئة ومشمسة، والمالطوبة في الإسكندرية.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 25",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll2-a10",
+   "unit": "u2",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "The streets are wet in Alexandria.",
+   "answer": true,
+   "explain": "ص 24: الشوارع مبللة في الإسكندرية بسبب المطر.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 25",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll2-a11",
+   "unit": "u2",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "When it's hot, people drink water and rest in the ______ .",
+   "options": [
+    "shade",
+    "street",
+    "heat",
+    "dust"
+   ],
+   "answer": 0,
+   "explain": "ص 25: shade = الظل.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 25",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll2-a12",
+   "unit": "u2",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "We wear hats to ______ ourselves from the sun.",
+   "options": [
+    "heat",
+    "clean",
+    "grow",
+    "protect"
+   ],
+   "answer": 3,
+   "explain": "ص 25: protect ourselves from the sun.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 25",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll2-a13",
+   "unit": "u2",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "In Aswan, the sun is very strong and the sky is ______ .",
+   "options": [
+    "dark",
+    "cloudy",
+    "clear",
+    "rainy"
+   ],
+   "answer": 2,
+   "explain": "ص 24: في أسوان السماء صافية.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 24",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll2-a14",
+   "unit": "u2",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "People check the ______ before they go outdoors to know if it is hot or cold.",
+   "answers": [
+    "weather",
+    "Weather"
+   ],
+   "explain": "ص 25: weather = الطقس.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 25",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll2-a15",
+   "unit": "u2",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Which sentence is in the present continuous?",
+   "options": [
+    "She plays tennis every day.",
+    "She played tennis yesterday.",
+    "She is playing tennis now.",
+    "She will play tennis tomorrow."
+   ],
+   "answer": 2,
+   "explain": "ص 26: المضارع المستمر = am/is/are + verb-ing.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 26",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll2-a16",
+   "unit": "u2",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "Maged ______ (play) tennis in the club now.",
+   "answers": [
+    "is playing",
+    "Is playing"
+   ],
+   "explain": "ص 26: now تدل على المضارع المستمر: is playing.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 26",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll2-a17",
+   "unit": "u2",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "They ______ (not play) in the garden now.",
+   "answers": [
+    "are not playing",
+    "Are not playing",
+    "aren't playing",
+    "Aren't playing",
+    "are not playing.",
+    "Are not playing."
+   ],
+   "explain": "ص 26: النفي في المضارع المستمر: are not + verb-ing.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 26",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll2-a18",
+   "unit": "u2",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "______ you watching TV now?",
+   "options": [
+    "Are",
+    "Is",
+    "Do",
+    "Does"
+   ],
+   "answer": 0,
+   "explain": "ص 26: السؤال يبدأ بـ Are مع you.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 26",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll3-a19",
+   "unit": "u2",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "The Nile is about ______ kilometres long.",
+   "answers": [
+    "6,650",
+    "٦,٦٥٠",
+    "6650",
+    "٦٦٥٠",
+    "6.650",
+    "٦.٦٥٠"
+   ],
+   "explain": "ص 28: طول النيل نحو 6650 كم.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 28",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll3-a20",
+   "unit": "u2",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "The Nile flows through Egypt from ______ to ______ .",
+   "options": [
+    "north / south",
+    "south / north",
+    "east / west",
+    "west / east"
+   ],
+   "answer": 1,
+   "explain": "ص 28: النيل يجري من الجنوب إلى الشمال.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 28",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll3-a21",
+   "unit": "u2",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "Crocodiles live in the Nile.",
+   "answer": true,
+   "explain": "ص 28: التماسيح تعيش في النيل وهي خطيرة.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 29",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll3-a22",
+   "unit": "u2",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "Farmers grow ______ like wheat and vegetables.",
+   "answers": [
+    "food",
+    "Food"
+   ],
+   "explain": "ص 29: من صندوق الكلمات: food.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 29",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll3-a23",
+   "unit": "u2",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Which bird can you see near the Nile?",
+   "options": [
+    "Penguin",
+    "Ostrich",
+    "Kingfisher",
+    "Parrot"
+   ],
+   "answer": 2,
+   "explain": "ص 28: طائر الرفراف (kingfisher) من طيور النيل.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 29",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll3-a24",
+   "unit": "u2",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "In the past, the river ______ every year and brought good soil.",
+   "answers": [
+    "flooded",
+    "Flooded"
+   ],
+   "explain": "ص 29: flooded = كان يفيض.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 29",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u2-ll3-a25",
+   "unit": "u2",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Which fish live in the Nile?",
+   "options": [
+    "Salmon and tuna",
+    "Tilapia and Nile perch",
+    "Sharks and whales",
+    "Cod and sardines"
+   ],
+   "answer": 1,
+   "explain": "ص 28: البلطي وقشر النيل.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 28",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a01",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Who brings food or packages to places?",
+   "options": [
+    "Tailor",
+    "Mechanic",
+    "Street cleaner",
+    "Delivery person"
+   ],
+   "answer": 3,
+   "explain": "ص 39: delivery person.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 39",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a02",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Water resources ______ make sure people get clean water.",
+   "options": [
+    "doctors",
+    "engineers",
+    "cleaners",
+    "officers"
+   ],
+   "answer": 1,
+   "explain": "ص 39: engineers.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 39",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a03",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Mechanics fix ______ .",
+   "options": [
+    "vehicles",
+    "computers",
+    "clothes",
+    "posters"
+   ],
+   "answer": 0,
+   "explain": "ص 39: الميكانيكي يصلح المركبات.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 39",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a04",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "The traffic officer helps people ______ the road.",
+   "options": [
+    "make",
+    "build",
+    "cross",
+    "clean"
+   ],
+   "answer": 2,
+   "explain": "ص 39: يساعد الناس على عبور الطريق.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 39",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a05",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "The ______ fixed my old dress.",
+   "answers": [
+    "tailor",
+    "Tailor"
+   ],
+   "explain": "ص 39: الخياط هو من يصلح الملابس.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 39",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a06",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "Adam is doing ______ for school.",
+   "answers": [
+    "research",
+    "Research"
+   ],
+   "explain": "ص 39: research = بحث.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 39",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a07",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "Yesterday, I saw a paramedic helping people in an ______ .",
+   "answers": [
+    "emergency",
+    "Emergency"
+   ],
+   "explain": "ص 39: emergency = حالة طارئة.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 39",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a08",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "Street ______ help keep the city beautiful.",
+   "answers": [
+    "cleaners",
+    "Cleaners"
+   ],
+   "explain": "ص 39: عمال النظافة.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 39",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a09",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Who helps sick or injured people and works in an ambulance?",
+   "options": [
+    "Paramedic",
+    "Architect",
+    "Tailor",
+    "Traffic officer"
+   ],
+   "answer": 0,
+   "explain": "ص 37: المسعف paramedic.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 37",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a10",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Who designs buildings?",
+   "options": [
+    "Mechanic",
+    "Architect",
+    "Street cleaner",
+    "Delivery person"
+   ],
+   "answer": 1,
+   "explain": "ص 37: المهندس المعماري يصمم المباني.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 37",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a11",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "vehicles are ______ .",
+   "options": [
+    "people who build roads",
+    "situations that need quick help",
+    "things people use to travel",
+    "groups of people in one place"
+   ],
+   "answer": 2,
+   "explain": "ص 37: المركبات وسائل انتقال مثل السيارات والأتوبيسات والدراجات.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 37",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a12",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "brave means ______ .",
+   "options": [
+    "afraid of difficult things",
+    "not afraid to do difficult or scary things",
+    "very tired",
+    "very fast"
+   ],
+   "answer": 1,
+   "explain": "ص 37: brave = غير خائف من فعل الأشياء الصعبة.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 37",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll1-a13",
+   "unit": "u3",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "emergency means ______ .",
+   "options": [
+    "a group of people who live together",
+    "things used to travel",
+    "looking for information",
+    "a sudden situation that needs quick help"
+   ],
+   "answer": 3,
+   "explain": "ص 37: حالة طارئة تحتاج مساعدة سريعة.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 37",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll2-a14",
+   "unit": "u3",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "The traffic near the school is ______ and dangerous.",
+   "options": [
+    "calm",
+    "great",
+    "noisy",
+    "helpful"
+   ],
+   "answer": 2,
+   "explain": "ص 40: noisy and dangerous.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 40",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll2-a15",
+   "unit": "u3",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "We should make signs that say \"Drive ______!\"",
+   "options": [
+    "fast",
+    "hard",
+    "great",
+    "slowly"
+   ],
+   "answer": 3,
+   "explain": "ص 40: Drive slowly.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 40",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll2-a16",
+   "unit": "u3",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "We should walk or ______ bikes.",
+   "options": [
+    "ride",
+    "fly",
+    "drive",
+    "hang"
+   ],
+   "answer": 0,
+   "explain": "ص 40: ride bikes.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 40",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll2-a17",
+   "unit": "u3",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "I ______ bring some garbage bags.",
+   "options": [
+    "can",
+    "can to",
+    "am can",
+    "able"
+   ],
+   "answer": 0,
+   "explain": "ص 41: can + المصدر للتعبير عن القدرة.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 41",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll2-a18",
+   "unit": "u3",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "She ______ (not can) walk to school.",
+   "answers": [
+    "can't",
+    "Can't",
+    "cannot",
+    "Cannot",
+    "can not",
+    "Can not"
+   ],
+   "explain": "ص 41: النفي can't / cannot.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 41",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll2-a19",
+   "unit": "u3",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "I am ______ (able) run fast.",
+   "answers": [
+    "able to",
+    "Able to"
+   ],
+   "explain": "ص 41: be able to + المصدر.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 41",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll2-a20",
+   "unit": "u3",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "She is able to ______ with the traffic officer.",
+   "options": [
+    "speaks",
+    "speak",
+    "speaking",
+    "spoke"
+   ],
+   "answer": 1,
+   "explain": "ص 41: after able to نضع المصدر: speak.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 41",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll3-a21",
+   "unit": "u3",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Thorns are ______ .",
+   "options": [
+    "soft colourful parts of a flower",
+    "birds that drink water",
+    "sharp points that grow on a stem or branch",
+    "deserts with no water"
+   ],
+   "answer": 2,
+   "explain": "ص 42: أشواك النبات لحمايته.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 42",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll3-a22",
+   "unit": "u3",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Petals are ______ .",
+   "options": [
+    "the soft, colourful parts that surround a flower's centre",
+    "sharp points on a stem",
+    "the lesson of a story",
+    "small animals in the desert"
+   ],
+   "answer": 0,
+   "explain": "ص 42: البتلات أجزاء لينة ملونة حول مركز الزهرة.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 42",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll3-a23",
+   "unit": "u3",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "To peck means ______ .",
+   "options": [
+    "to share water with a friend",
+    "to grow in a dry desert",
+    "to say sorry",
+    "to hit or pick up something with a beak"
+   ],
+   "answer": 3,
+   "explain": "ص 42: peck = ينقر بمنقاره.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 42",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll3-a24",
+   "unit": "u3",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "A moral is ______ .",
+   "options": [
+    "the last page of a story",
+    "the lesson or message we learn from a story",
+    "the name of the main character",
+    "a place in the desert"
+   ],
+   "answer": 1,
+   "explain": "ص 42: المغزى هو الدرس المستفاد من القصة.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 42",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll3-a25",
+   "unit": "u3",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "At the beginning of the story, the rose liked the cactus.",
+   "answer": false,
+   "explain": "ص 44: في البداية لم تحب الوردة الصبار.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 44",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll3-a26",
+   "unit": "u3",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "The kind cactus shared his stored water with the rose.",
+   "answer": true,
+   "explain": "ص 43-44: الصبار شارك ماءه مع الوردة.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 44",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll3-a27",
+   "unit": "u3",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "The bird drank some water from inside the rose.",
+   "answer": false,
+   "explain": "ص 43-44: الطائر شرب من داخل الصبار لا الوردة.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 44",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll3-a28",
+   "unit": "u3",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "Feeling ______ , the rose said sorry to the cactus.",
+   "answers": [
+    "embarrassed",
+    "Embarrassed"
+   ],
+   "explain": "ص 43: شعرت بالخجل فاعتذرت.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 43",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u3-ll3-a29",
+   "unit": "u3",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "What is the moral of The Proud Rose?",
+   "options": [
+    "Water is important for plants.",
+    "Don't judge others by how they look.",
+    "Birds are clever animals.",
+    "Deserts are very hot places."
+   ],
+   "answer": 1,
+   "explain": "ص 44: المغزى ألا نحكم على الناس من شكلهم.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 44",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a01",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "What kind of project is Omar working on?",
+   "options": [
+    "A history project",
+    "A science project",
+    "A maths project",
+    "An art project"
+   ],
+   "answer": 0,
+   "explain": "Omar is preparing a history project about materials the Ancient Egyptians used.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a02",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Ancient Egyptians used ______ to write on.",
+   "options": [
+    "linen",
+    "papyrus",
+    "clay",
+    "granite"
+   ],
+   "answer": 1,
+   "explain": "Papyrus was the writing material of the Ancient Egyptians.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a03",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Papyrus is a writing material that ______.",
+   "options": [
+    "is cheap and easy to find",
+    "lasts for a long time",
+    "is made of stone",
+    "is only used today"
+   ],
+   "answer": 1,
+   "explain": "The book describes papyrus as a writing material that lasts long.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a04",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Ancient Egyptians used ______ to wrap mummies.",
+   "options": [
+    "linen",
+    "granite",
+    "papyrus",
+    "clay"
+   ],
+   "answer": 0,
+   "explain": "Linen was used to wrap mummies.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 57",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a05",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Ancient Egyptians carved huge statues from ______.",
+   "options": [
+    "clay",
+    "papyrus",
+    "granite",
+    "linen"
+   ],
+   "answer": 2,
+   "explain": "Granite is a hard stone, so it was used for huge statues.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 57",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a06",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Ancient Egyptians used coloured ______ to make jewellery.",
+   "options": [
+    "stones",
+    "temples",
+    "flax",
+    "pots"
+   ],
+   "answer": 0,
+   "explain": "Coloured stones were used for jewellery.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 57",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a07",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "______ means very old, from a long time ago.",
+   "options": [
+    "Modern",
+    "Ancient",
+    "Curious",
+    "Precious"
+   ],
+   "answer": 1,
+   "explain": "Ancient = very old, from a long time ago.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a08",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "______ means to continue to exist for a long time.",
+   "options": [
+    "Decorate",
+    "Survive",
+    "Wrap",
+    "Carve"
+   ],
+   "answer": 1,
+   "explain": "Survive = continue to exist for a long time.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a09",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "______ means to make something look nice or beautiful.",
+   "options": [
+    "Survive",
+    "Material",
+    "Decorate",
+    "Wrap"
+   ],
+   "answer": 2,
+   "explain": "Decorate = make something look nice or beautiful.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a10",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "A ______ is something used to make things.",
+   "options": [
+    "material",
+    "mineral",
+    "museum",
+    "temple"
+   ],
+   "answer": 0,
+   "explain": "Material = something used to make things.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a11",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "The gift was ______ in shiny paper.",
+   "options": [
+    "decorated",
+    "wrapped",
+    "carved",
+    "survived"
+   ],
+   "answer": 1,
+   "explain": "Wrapped = covered by putting paper or cloth around something.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a12",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Linen is made from ______.",
+   "options": [
+    "flax",
+    "clay",
+    "sand",
+    "granite"
+   ],
+   "answer": 0,
+   "explain": "Linen is made from flax.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a13",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Which material is still used today in buildings and temples?",
+   "options": [
+    "Papyrus",
+    "Stone",
+    "Linen",
+    "Clay"
+   ],
+   "answer": 1,
+   "explain": "Stone is still used in buildings today.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 56",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a14",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "tf",
+   "prompt": "Clay is a soft material that can be shaped into pots.",
+   "answer": true,
+   "explain": "Clay is soft, so it is shaped into pots and bricks.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 57",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a15",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "tf",
+   "prompt": "Ancient Egyptians used gold to make pots.",
+   "answer": false,
+   "explain": "Pots were made of clay; gold was used for jewellery.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 57",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l1-a16",
+   "unit": "u4",
+   "lesson": "l1",
+   "type": "tf",
+   "prompt": "Papyrus and linen were both used by the Ancient Egyptians.",
+   "answer": true,
+   "explain": "They wrote on papyrus and wrapped mummies in linen.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 57",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a17",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "We use ______ to get energy from the sun.",
+   "options": [
+    "solar panels",
+    "fuel",
+    "coal",
+    "wood"
+   ],
+   "answer": 0,
+   "explain": "Solar panels change sunlight into electricity.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 59",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a18",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Gases from cars and buses can ______ the air.",
+   "options": [
+    "protect",
+    "pollute",
+    "save",
+    "clean"
+   ],
+   "answer": 1,
+   "explain": "These gases make the air dirty, so they pollute it.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 59",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a19",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Don't ______ water when you brush your teeth.",
+   "options": [
+    "save",
+    "waste",
+    "protect",
+    "need"
+   ],
+   "answer": 1,
+   "explain": "Leaving the tap open wastes water.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 59",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a20",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "We must ______ the Earth from pollution.",
+   "options": [
+    "waste",
+    "pollute",
+    "protect",
+    "forget"
+   ],
+   "answer": 2,
+   "explain": "Protect = keep something safe from harm.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 59",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a21",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "______ is the usual weather in a place over a long time.",
+   "options": [
+    "Climate",
+    "Energy",
+    "Fuel",
+    "Pollution"
+   ],
+   "answer": 0,
+   "explain": "Climate = the usual weather in a place over a long time.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 59",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a22",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "To make something dirty or unsafe is to ______ it.",
+   "options": [
+    "protect",
+    "pollute",
+    "save",
+    "clean"
+   ],
+   "answer": 1,
+   "explain": "Pollute = make something dirty or unsafe.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 59",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a23",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Being ______ means caring for something so you do not cause harm.",
+   "options": [
+    "careful",
+    "curious",
+    "cheerful",
+    "ancient"
+   ],
+   "answer": 0,
+   "explain": "Careful = caring so you do not make mistakes or cause harm.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 59",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a24",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "Solar energy pollutes the air.",
+   "answer": false,
+   "explain": "Solar energy is clean and does not pollute.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 58",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a25",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "Walking or biking short distances saves energy.",
+   "answer": true,
+   "explain": "Walking and biking use no fuel, so they save energy.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 58",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a26",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "Energy from the sun and the wind is clean.",
+   "answer": true,
+   "explain": "The book says sun and wind are clean and do not pollute.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 58",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a27",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "Burning oil and gas is good for the Earth.",
+   "answer": false,
+   "explain": "Oil and gas can harm the Earth.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 58",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a28",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "We should turn off the ______ when we leave the room.",
+   "answers": [
+    "lights",
+    "Lights",
+    "light",
+    "Light"
+   ],
+   "explain": "Turning off lights saves electricity.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 58",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a29",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "Egypt uses electricity, gas and ______ power.",
+   "answers": [
+    "solar",
+    "Solar"
+   ],
+   "explain": "Egypt uses electricity, natural gas and solar power.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 58",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l2-a30",
+   "unit": "u4",
+   "lesson": "l2",
+   "type": "short",
+   "prompt": "Why should we turn off lights and fans when we do not need them?",
+   "explain": "Because they use electricity, and wasting energy costs money and harms the planet.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 59",
+   "marks": 1,
+   "diff": "medium"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a31",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Valuable things under the ground in Egypt are called ______.",
+   "options": [
+    "minerals",
+    "materials",
+    "climate",
+    "energy"
+   ],
+   "answer": 0,
+   "explain": "Minerals are valuable things under the ground.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 62",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a32",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Where do we find oil in Egypt?",
+   "options": [
+    "In the Nile and the sea",
+    "In the Western Desert and Sinai",
+    "In the Eastern Desert only",
+    "In Upper Egypt only"
+   ],
+   "answer": 1,
+   "explain": "Oil is deep under the ground, especially in the Western Desert and Sinai.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 62",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a33",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Iron is used to make ______.",
+   "options": [
+    "paper",
+    "steel",
+    "glass",
+    "linen"
+   ],
+   "answer": 1,
+   "explain": "Iron is a strong metal used to make steel.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 62",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a34",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Egypt still finds gold in the ______ Desert.",
+   "options": [
+    "Western",
+    "Eastern",
+    "Nubian",
+    "Libyan"
+   ],
+   "answer": 1,
+   "explain": "Gold is found in the Eastern Desert.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 62",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a35",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Which mineral is used to make cars go?",
+   "options": [
+    "Gold",
+    "Iron",
+    "Oil",
+    "Soil"
+   ],
+   "answer": 2,
+   "explain": "Oil gives the fuel that makes cars and buses go.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 63",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a36",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "What does oil look like when it comes out of the ground?",
+   "options": [
+    "A black liquid",
+    "A yellow metal",
+    "A white stone",
+    "A soft clay"
+   ],
+   "answer": 0,
+   "explain": "The book describes oil as a black liquid.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 62",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a37",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "Natural gas is used for cooking, heating and making electricity.",
+   "answer": true,
+   "explain": "Natural gas is used for cooking, heating and electricity.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 62",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a38",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "Oil is found in the air.",
+   "answer": false,
+   "explain": "Oil is found deep under the ground, not in the air.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 63",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a39",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "The soil in Egypt contains minerals that help plants grow.",
+   "answer": true,
+   "explain": "Soil minerals help plants grow big and strong.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 62",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a40",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "Ancient Egyptians made jewellery from natural gas.",
+   "answer": false,
+   "explain": "They made jewellery from gold.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 63",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a41",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "Egypt sells ______ to other countries, and this brings money.",
+   "answers": [
+    "oil",
+    "Oil"
+   ],
+   "explain": "Egypt sells oil to other countries.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 62",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l3-a42",
+   "unit": "u4",
+   "lesson": "l3",
+   "type": "short",
+   "prompt": "Why are natural resources important for Egypt?",
+   "explain": "They help Egypt grow and develop: oil brings money, gas gives energy, and soil helps plants grow.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 63",
+   "marks": 1,
+   "diff": "medium"
+  },
+  {
+   "id": "p6-english-1-u4-l4-a43",
+   "unit": "u4",
+   "lesson": "l4",
+   "type": "mcq",
+   "prompt": "You ______ turn off the lights to save energy. It is a rule.",
+   "options": [
+    "should",
+    "must",
+    "mustn't",
+    "shouldn't"
+   ],
+   "answer": 1,
+   "explain": "Must + infinitive expresses a very important rule.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 60",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l4-a44",
+   "unit": "u4",
+   "lesson": "l4",
+   "type": "mcq",
+   "prompt": "You ______ throw rubbish on the ground. It is not allowed.",
+   "options": [
+    "must",
+    "should",
+    "mustn't",
+    "shouldn't"
+   ],
+   "answer": 2,
+   "explain": "Mustn't + infinitive means something is not allowed.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 60",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l4-a45",
+   "unit": "u4",
+   "lesson": "l4",
+   "type": "mcq",
+   "prompt": "You ______ walk to school if it is close. It is a good idea.",
+   "options": [
+    "must",
+    "mustn't",
+    "should",
+    "shouldn't"
+   ],
+   "answer": 2,
+   "explain": "Should + infinitive gives advice or a good idea.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 60",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l4-a46",
+   "unit": "u4",
+   "lesson": "l4",
+   "type": "mcq",
+   "prompt": "You ______ waste water when you wash your hands. It is not a good idea.",
+   "options": [
+    "should",
+    "shouldn't",
+    "must",
+    "mustn't"
+   ],
+   "answer": 1,
+   "explain": "Shouldn't + infinitive means it is not a good idea.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 60",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l4-a47",
+   "unit": "u4",
+   "lesson": "l4",
+   "type": "fill",
+   "prompt": "Students ______ run in the corridor. It is not allowed.",
+   "answers": [
+    "mustn't",
+    "Mustn't",
+    "must not",
+    "Must not"
+   ],
+   "explain": "Not allowed = mustn't + infinitive.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 60",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l4-a48",
+   "unit": "u4",
+   "lesson": "l4",
+   "type": "fill",
+   "prompt": "You ______ wear a helmet when you ride a bike. It is very important.",
+   "answers": [
+    "must",
+    "Must"
+   ],
+   "explain": "Very important or a rule = must + infinitive.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 60",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l4-a49",
+   "unit": "u4",
+   "lesson": "l4",
+   "type": "tf",
+   "prompt": "After 'must' we use the infinitive form of the verb.",
+   "answer": true,
+   "explain": "Must and mustn't are followed by the infinitive: must turn off.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 60",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l4-a50",
+   "unit": "u4",
+   "lesson": "l4",
+   "type": "mcq",
+   "prompt": "Which sentence gives advice?",
+   "options": [
+    "You mustn't smoke here.",
+    "You should drink more water.",
+    "You must stop at the red light.",
+    "You mustn't park here."
+   ],
+   "answer": 1,
+   "explain": "Should gives advice; must and mustn't give rules.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 60",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a01",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "What is the High Dam?",
+   "options": [
+    "A huge wall across the Nile in Aswan",
+    "A lake in the desert",
+    "A bridge in Cairo",
+    "A canal in Sinai"
+   ],
+   "answer": 0,
+   "explain": "The High Dam is a huge wall that crosses the Nile River in Aswan.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a02",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "The lake behind the High Dam is called ______.",
+   "options": [
+    "Lake Nasser",
+    "Lake Qarun",
+    "the Red Sea",
+    "the Delta"
+   ],
+   "answer": 0,
+   "explain": "The dam holds a large lake called Lake Nasser.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a03",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "Why did Egyptians build the High Dam?",
+   "options": [
+    "To solve problems with flooding and drought",
+    "To make a beach",
+    "To build hotels",
+    "To stop farming"
+   ],
+   "answer": 0,
+   "explain": "They built it to solve flooding and drought and to give clean electricity.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a04",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "Egyptians built the High Dam between ______.",
+   "options": [
+    "1950 and 1960",
+    "1960 and 1970",
+    "1970 and 1980",
+    "1980 and 1990"
+   ],
+   "answer": 1,
+   "explain": "It was built in Aswan between 1960 and 1970.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a05",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "When was the High Dam officially completed and opened?",
+   "options": [
+    "1950",
+    "1960",
+    "1970",
+    "1980"
+   ],
+   "answer": 2,
+   "explain": "It was officially completed and opened in 1970.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a06",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "tf",
+   "prompt": "The High Dam stops the Nile from flooding.",
+   "answer": true,
+   "explain": "The dam stops the river from flooding and keeps water for the year.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a07",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "tf",
+   "prompt": "The High Dam sends electricity to houses, schools, hospitals and factories.",
+   "answer": true,
+   "explain": "The dam sends electricity across Egypt.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a08",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "fill",
+   "prompt": "Farmers use the dam's water for ______ to grow vegetables, fruits and grains.",
+   "answers": [
+    "irrigation",
+    "Irrigation"
+   ],
+   "explain": "Irrigation means using water to grow crops.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a09",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "short",
+   "prompt": "How does the High Dam help people?",
+   "explain": "It stops dangerous floods, keeps water for the year, gives water for irrigation and sends electricity across Egypt.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 67",
+   "marks": 1,
+   "diff": "medium"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a10",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "When you do research, you should ______.",
+   "options": [
+    "copy notes from the internet",
+    "write short notes in your own words",
+    "use only one resource",
+    "write long notes"
+   ],
+   "answer": 1,
+   "explain": "The book's tips say: write short notes in your own words.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 66",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a11",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "Which is a good tip for doing research?",
+   "options": [
+    "Use an unfriendly style",
+    "Copy notes from the internet",
+    "Check spelling, grammar and punctuation",
+    "Use only one source"
+   ],
+   "answer": 2,
+   "explain": "Checking spelling, grammar and punctuation is one of the research tips.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 66",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u4-l5-a12",
+   "unit": "u4",
+   "lesson": "l5",
+   "type": "tf",
+   "prompt": "You should use different sources like your school book, safe websites, or ask an adult.",
+   "answer": true,
+   "explain": "The book lists these as good sources for research.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 66",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a01",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "You need a ______ to travel to another country.",
+   "options": [
+    "passport",
+    "brochure",
+    "souvenir",
+    "desk"
+   ],
+   "answer": 0,
+   "explain": "You show your passport when you travel to another country.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 72",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a02",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "A ______ tells you about a place and its attractions.",
+   "options": [
+    "passport",
+    "brochure",
+    "luggage",
+    "desk"
+   ],
+   "answer": 1,
+   "explain": "A brochure gives information about a place.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 72",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a03",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "A tour with a guide is called a ______.",
+   "options": [
+    "travel plan",
+    "guided tour",
+    "souvenir",
+    "exhibition"
+   ],
+   "answer": 1,
+   "explain": "A guided tour is a tour with a guide.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 72",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a04",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "I bought a small pyramid as a ______ from the gift shop.",
+   "options": [
+    "souvenir",
+    "brochure",
+    "passport",
+    "exhibition"
+   ],
+   "answer": 0,
+   "explain": "A souvenir is something you buy to remember a place.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 72",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a05",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "We saw a mummy in the new ______ at the museum.",
+   "options": [
+    "information desk",
+    "exhibition",
+    "luggage",
+    "tour"
+   ],
+   "answer": 1,
+   "explain": "An exhibition is a display of special things in a museum.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 72",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a06",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Our teacher gave us a ______ with the times and places for the trip.",
+   "options": [
+    "souvenir",
+    "travel plan",
+    "passport",
+    "brochure"
+   ],
+   "answer": 1,
+   "explain": "A travel plan shows times and places for a trip.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 72",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a07",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "I went to the ______ when I did not know where to go.",
+   "options": [
+    "information desk",
+    "exhibition",
+    "guided tour",
+    "luggage"
+   ],
+   "answer": 0,
+   "explain": "You ask for help at the information desk.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 72",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a08",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "We ______ a hotel room before we travel.",
+   "options": [
+    "pack",
+    "book",
+    "board",
+    "fly"
+   ],
+   "answer": 1,
+   "explain": "Book = reserve a room or a ticket.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 70",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a09",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Where do you put your clothes when you travel?",
+   "options": [
+    "In your luggage",
+    "In your brochure",
+    "At the information desk",
+    "In your passport"
+   ],
+   "answer": 0,
+   "explain": "Luggage is what you carry your clothes in.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 70",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a10",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "Don't forget to ______ your suitcase the night before the trip.",
+   "answers": [
+    "pack",
+    "Pack"
+   ],
+   "explain": "Pack = put your things in a bag or suitcase.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 70",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a11",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "You must show your ______ at the airport.",
+   "answers": [
+    "passport",
+    "Passport"
+   ],
+   "explain": "The passport is checked at the airport.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 70",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l1-a12",
+   "unit": "u5",
+   "lesson": "l1",
+   "type": "tf",
+   "prompt": "You show your passport when you travel to another country.",
+   "answer": true,
+   "explain": "A passport is the document you show when you travel abroad.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 70",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a13",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Al Galala City is built on a plateau near ______.",
+   "options": [
+    "Ain Sokhna",
+    "Aswan",
+    "Alexandria",
+    "Luxor"
+   ],
+   "answer": 0,
+   "explain": "Al Galala Plateau is near Ain Sokhna.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 73",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a14",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "The national plan for Al Galala City was devised in ______.",
+   "options": [
+    "2005",
+    "2010",
+    "2015",
+    "2020"
+   ],
+   "answer": 2,
+   "explain": "The plan was devised in 2015.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 73",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a15",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "What can students study at Galala University?",
+   "options": [
+    "Medicine and engineering",
+    "Only history",
+    "Only art",
+    "Only farming"
+   ],
+   "answer": 0,
+   "explain": "Galala University welcomes students to study medicine, engineering and more.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 73",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a16",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Al Galala is described as one of Egypt's leading ______ cities.",
+   "options": [
+    "ancient",
+    "smart",
+    "crowded",
+    "old"
+   ],
+   "answer": 1,
+   "explain": "It is one of Egypt's leading smart cities.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 73",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a17",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Why did the government devise the plan in 2015?",
+   "options": [
+    "To reduce crowding in older cities",
+    "To build new airports",
+    "To close old schools",
+    "To stop tourism"
+   ],
+   "answer": 0,
+   "explain": "The plan aims to reduce crowding in older cities.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 73",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a18",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "Al Galala City is located on the Mediterranean Sea.",
+   "answer": false,
+   "explain": "It is on Al Galala Plateau near Ain Sokhna, not on the Mediterranean Sea.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 74",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a19",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "The cable car is one of the main attractions in Al Galala City.",
+   "answer": true,
+   "explain": "Its famous cable car gives views from the mountain to the sea.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 74",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a20",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "The plateau was empty in the past.",
+   "answer": true,
+   "explain": "The area was empty in the past and is now full of life.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 74",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a21",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "Only Egyptians are allowed to study at Galala University.",
+   "answer": false,
+   "explain": "It welcomes students from Egypt and abroad.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 74",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a22",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "More families are moving to Al Galala to enjoy its ______ environment.",
+   "answers": [
+    "peaceful",
+    "Peaceful"
+   ],
+   "explain": "The book says families move there for the peaceful environment.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 73",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a23",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "The government plans more homes, parks and ______ links.",
+   "answers": [
+    "transportation",
+    "Transportation",
+    "transport",
+    "Transport"
+   ],
+   "explain": "More transportation links are planned.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 73",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l2-a24",
+   "unit": "u5",
+   "lesson": "l2",
+   "type": "short",
+   "prompt": "How was Al Galala Plateau different in the past from today?",
+   "explain": "In the past the area was empty; today it is a city full of life with hotels, a university and people working and living there.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 74",
+   "marks": 1,
+   "diff": "medium"
+  },
+  {
+   "id": "p6-english-1-u5-l3-a25",
+   "unit": "u5",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "He ______ his new shoes last morning. (clean)",
+   "answers": [
+    "cleaned",
+    "Cleaned"
+   ],
+   "explain": "Regular verb: clean + ed.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l3-a26",
+   "unit": "u5",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "The teacher ______ at the library yesterday. (not be)",
+   "answers": [
+    "wasn't",
+    "Wasn't",
+    "was not",
+    "Was not"
+   ],
+   "explain": "The negative of was is wasn't.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l3-a27",
+   "unit": "u5",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "They ______ dinner an hour ago. (have)",
+   "answers": [
+    "had",
+    "Had"
+   ],
+   "explain": "Have is irregular: had.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l3-a28",
+   "unit": "u5",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "______ you enjoy the trip last week? (Do)",
+   "answers": [
+    "Did",
+    "did"
+   ],
+   "explain": "Questions in the past simple start with Did + subject + infinitive.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l3-a29",
+   "unit": "u5",
+   "lesson": "l3",
+   "type": "fill",
+   "prompt": "Did you ______ the report yesterday? (finish)",
+   "answers": [
+    "finish",
+    "Finish"
+   ],
+   "explain": "After did we use the infinitive, not the past form.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l3-a30",
+   "unit": "u5",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "The past form of 'go' is ______.",
+   "options": [
+    "goed",
+    "went",
+    "gone",
+    "going"
+   ],
+   "answer": 1,
+   "explain": "Go is irregular: go - went.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l3-a31",
+   "unit": "u5",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "Noha didn't cleaned the house.",
+    "Noha didn't clean the house.",
+    "Noha not cleaned the house.",
+    "Noha doesn't cleaned the house."
+   ],
+   "answer": 1,
+   "explain": "After didn't we use the infinitive: didn't clean.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l3-a32",
+   "unit": "u5",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "The past form of 'cry' is ______.",
+   "options": [
+    "cryed",
+    "cried",
+    "cryd",
+    "cries"
+   ],
+   "answer": 1,
+   "explain": "Verbs ending in a consonant + y change y to ied: cried.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l3-a33",
+   "unit": "u5",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Which question is correct?",
+   "options": [
+    "Was Maher at home yesterday?",
+    "Did Maher was at home yesterday?",
+    "Did Maher be at home yesterday?",
+    "Was Maher at home yesterday did?"
+   ],
+   "answer": 0,
+   "explain": "With the verb to be we make questions with was/were, without did.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l3-a34",
+   "unit": "u5",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "We use 'did' to make questions with the verb 'to be'.",
+   "answer": false,
+   "explain": "With the verb to be we use was/were, not did.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l3-a35",
+   "unit": "u5",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "We add -ed, -d or -ied to regular verbs in the past simple.",
+   "answer": true,
+   "explain": "Regular verbs take -ed, -d or -ied.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 75",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l4-a36",
+   "unit": "u5",
+   "lesson": "l4",
+   "type": "mcq",
+   "prompt": "______ means a group of things tied together.",
+   "options": [
+    "A bundle",
+    "Strength",
+    "Wisdom",
+    "A moral"
+   ],
+   "answer": 0,
+   "explain": "A bundle is a group of things tied together.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 76",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l4-a37",
+   "unit": "u5",
+   "lesson": "l4",
+   "type": "mcq",
+   "prompt": "______ means to come together.",
+   "options": [
+    "Argue",
+    "Unite",
+    "Bundle",
+    "Sort"
+   ],
+   "answer": 1,
+   "explain": "Unite = come together.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 76",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l4-a38",
+   "unit": "u5",
+   "lesson": "l4",
+   "type": "mcq",
+   "prompt": "______ means using your knowledge to make good decisions.",
+   "options": [
+    "Strength",
+    "Wisdom",
+    "Setting",
+    "Moral"
+   ],
+   "answer": 1,
+   "explain": "Wisdom = using your knowledge to make good decisions.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 76",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l4-a39",
+   "unit": "u5",
+   "lesson": "l4",
+   "type": "mcq",
+   "prompt": "______ means to give reasons for or against something.",
+   "options": [
+    "Unite",
+    "Argue",
+    "Bundle",
+    "Break"
+   ],
+   "answer": 1,
+   "explain": "Argue = give reasons for or against something.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 76",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l4-a40",
+   "unit": "u5",
+   "lesson": "l4",
+   "type": "mcq",
+   "prompt": "The father in the story was a ______.",
+   "options": [
+    "farmer",
+    "teacher",
+    "doctor",
+    "driver"
+   ],
+   "answer": 0,
+   "explain": "The old man in the story is a farmer.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 77",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l4-a41",
+   "unit": "u5",
+   "lesson": "l4",
+   "type": "mcq",
+   "prompt": "Why did the father give his sons a bundle of sticks?",
+   "options": [
+    "To teach them to work together",
+    "To make a fire",
+    "To sell them",
+    "To build a house"
+   ],
+   "answer": 0,
+   "explain": "The bundle showed them that together they are strong.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 77",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l4-a42",
+   "unit": "u5",
+   "lesson": "l4",
+   "type": "tf",
+   "prompt": "The sons could break the bundle of sticks easily.",
+   "answer": false,
+   "explain": "They could not break the bundle, only the single sticks.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 77",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l4-a43",
+   "unit": "u5",
+   "lesson": "l4",
+   "type": "tf",
+   "prompt": "The old man lived in a small village near the Nile.",
+   "answer": true,
+   "explain": "The setting is a small village near the Nile a long time ago.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 77",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l4-a44",
+   "unit": "u5",
+   "lesson": "l4",
+   "type": "fill",
+   "prompt": "The moral of the story is that people are stronger when they ______.",
+   "answers": [
+    "unite",
+    "Unite",
+    "work together",
+    "Work together"
+   ],
+   "explain": "United, the sons are strong; divided, they are weak.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 77",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l4-a45",
+   "unit": "u5",
+   "lesson": "l4",
+   "type": "short",
+   "prompt": "What did the sons learn from their father?",
+   "explain": "They learned that they are strong when they work together and weak when they argue.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 77",
+   "marks": 1,
+   "diff": "medium"
+  },
+  {
+   "id": "p6-english-1-u5-l5-a46",
+   "unit": "u5",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "Solar energy comes from the ______.",
+   "options": [
+    "sun",
+    "wind",
+    "water",
+    "oil"
+   ],
+   "answer": 0,
+   "explain": "Solar energy comes from the sun.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 80",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l5-a47",
+   "unit": "u5",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "Benban Solar Park is near ______.",
+   "options": [
+    "Aswan",
+    "Cairo",
+    "Alexandria",
+    "Sinai"
+   ],
+   "answer": 0,
+   "explain": "Benban Solar Park is near Aswan.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 80",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l5-a48",
+   "unit": "u5",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "Benban Solar Park has over ______ million solar panels.",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "10"
+   ],
+   "answer": 2,
+   "explain": "The park has over 6 million panels.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 80",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l5-a49",
+   "unit": "u5",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "The project created thousands of ______.",
+   "options": [
+    "jobs",
+    "schools",
+    "roads",
+    "hospitals"
+   ],
+   "answer": 0,
+   "explain": "It created thousands of jobs for engineers, builders and villagers.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 80",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l5-a50",
+   "unit": "u5",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "How does the writer feel about the project?",
+   "options": [
+    "Proud",
+    "Worried",
+    "Angry",
+    "Bored"
+   ],
+   "answer": 0,
+   "explain": "Mariam says she is proud of this step.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 80",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l5-a51",
+   "unit": "u5",
+   "lesson": "l5",
+   "type": "tf",
+   "prompt": "Benban Solar Park was built between 2018 and 2019.",
+   "answer": true,
+   "explain": "The park was built between 2018 and 2019.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 79",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l5-a52",
+   "unit": "u5",
+   "lesson": "l5",
+   "type": "tf",
+   "prompt": "Benban uses fuel that pollutes the air.",
+   "answer": false,
+   "explain": "It uses clean solar energy and reduces pollution.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 79",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l5-a53",
+   "unit": "u5",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "'The park opened in November 2019.' This sentence is a ______.",
+   "options": [
+    "fact",
+    "opinion",
+    "story",
+    "question"
+   ],
+   "answer": 0,
+   "explain": "A date that can be checked is a fact.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 80",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l5-a54",
+   "unit": "u5",
+   "lesson": "l5",
+   "type": "mcq",
+   "prompt": "'I believe Benban Solar Park is a great idea.' This sentence is an ______.",
+   "options": [
+    "fact",
+    "opinion",
+    "instruction",
+    "example"
+   ],
+   "answer": 1,
+   "explain": "'I believe' shows the writer's opinion.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 80",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-l5-a55",
+   "unit": "u5",
+   "lesson": "l5",
+   "type": "fill",
+   "prompt": "Benban gives Egypt clean, ______ energy.",
+   "answers": [
+    "sustainable",
+    "Sustainable"
+   ],
+   "explain": "Solar energy is clean and sustainable.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 79",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-rev-a56",
+   "unit": "u5",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "Which word ends with the /ɪd/ sound?",
+   "options": [
+    "watched",
+    "played",
+    "needed",
+    "washed"
+   ],
+   "answer": 2,
+   "explain": "After t or d we pronounce -ed as /ɪd/: needed.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 78",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-rev-a57",
+   "unit": "u5",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "Which word ends with the /t/ sound?",
+   "options": [
+    "cleaned",
+    "watched",
+    "played",
+    "loved"
+   ],
+   "answer": 1,
+   "explain": "After p, k, f, s, ch, sh we pronounce -ed as /t/: watched.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 78",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-rev-a58",
+   "unit": "u5",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "Which word ends with the /d/ sound?",
+   "options": [
+    "wanted",
+    "painted",
+    "called",
+    "kissed"
+   ],
+   "answer": 2,
+   "explain": "After a vowel or a voiced sound we pronounce -ed as /d/: called.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 78",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-rev-a59",
+   "unit": "u5",
+   "lesson": "rev",
+   "type": "tf",
+   "prompt": "We pronounce -ed as /ɪd/ after words ending in t or d.",
+   "answer": true,
+   "explain": "Wanted and needed end with the /ɪd/ sound.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 78",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-rev-a60",
+   "unit": "u5",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "The Lotus Chalice is made of ______.",
+   "options": [
+    "alabaster",
+    "gold",
+    "glass",
+    "clay"
+   ],
+   "answer": 0,
+   "explain": "The Lotus Chalice is made of alabaster.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 81",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-rev-a61",
+   "unit": "u5",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "Where is the Lotus Chalice now?",
+   "options": [
+    "In the Grand Egyptian Museum",
+    "In the British Museum",
+    "In Al Galala",
+    "In Aswan"
+   ],
+   "answer": 0,
+   "explain": "It is now in the Grand Egyptian Museum.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 81",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-rev-a62",
+   "unit": "u5",
+   "lesson": "rev",
+   "type": "tf",
+   "prompt": "The Lotus Chalice was found in King Tutankhamun's tomb.",
+   "answer": true,
+   "explain": "It was found in his tomb.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 81",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-rev-a63",
+   "unit": "u5",
+   "lesson": "rev",
+   "type": "fill",
+   "prompt": "The Lotus Chalice is a symbol of eternal ______ and beauty.",
+   "answers": [
+    "life",
+    "Life"
+   ],
+   "explain": "It symbolised eternal life and beauty.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 81",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u5-rev-a64",
+   "unit": "u5",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "A display of special things in a museum is an ______.",
+   "options": [
+    "exhibition",
+    "information desk",
+    "travel plan",
+    "souvenir"
+   ],
+   "answer": 0,
+   "explain": "An exhibition displays special things in a museum.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 82",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a01",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "A small pool of water on the ground is a ______.",
+   "options": [
+    "puddle",
+    "hose",
+    "pipe",
+    "tap"
+   ],
+   "answer": 0,
+   "explain": "Puddles are small pools of water on the ground.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 86",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a02",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Water going over the edge of a full sink is an ______.",
+   "options": [
+    "overflow",
+    "leak",
+    "puddle",
+    "drop"
+   ],
+   "answer": 0,
+   "explain": "Overflow = go over the edge.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 86",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a03",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "A ______ lets water escape through a hole or a crack.",
+   "options": [
+    "tap",
+    "leak",
+    "hose",
+    "puddle"
+   ],
+   "answer": 1,
+   "explain": "A leaky pipe lets water escape through a hole or crack.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 86",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a04",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "We use a ______ to water the garden.",
+   "options": [
+    "hose",
+    "tap",
+    "pipe",
+    "puddle"
+   ],
+   "answer": 0,
+   "explain": "A hose carries water to the garden.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 86",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a05",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "The corridor inside a building is a ______.",
+   "options": [
+    "hallway",
+    "hose",
+    "pipe",
+    "puddle"
+   ],
+   "answer": 0,
+   "explain": "A hallway is a corridor inside a building.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 86",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a06",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "A tap that keeps dripping has a ______.",
+   "answers": [
+    "leak",
+    "Leak"
+   ],
+   "explain": "Water escaping through a crack is a leak.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 86",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a07",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "'Precious' means ______.",
+   "options": [
+    "very valuable; something we must protect",
+    "very cheap",
+    "easy to find",
+    "made of gold"
+   ],
+   "answer": 0,
+   "explain": "Precious = very valuable, so we must protect it.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 87",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a08",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "'Curious' means ______.",
+   "options": [
+    "wanting to know or learn more",
+    "feeling tired",
+    "being angry",
+    "feeling afraid"
+   ],
+   "answer": 0,
+   "explain": "Curious = wanting to know or learn more.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 87",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a09",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Natural things we use, like water, air and energy, are called ______.",
+   "options": [
+    "resources",
+    "puddles",
+    "pipes",
+    "hoses"
+   ],
+   "answer": 0,
+   "explain": "Resources are the natural things we use.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 87",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a10",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "'Fix' means ______.",
+   "options": [
+    "to repair something broken",
+    "to break something",
+    "to waste something",
+    "to buy something"
+   ],
+   "answer": 0,
+   "explain": "Fix = repair something broken.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 87",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a11",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "'Cheerful' means ______.",
+   "options": [
+    "happy, positive and friendly",
+    "sad and quiet",
+    "angry and loud",
+    "tired and slow"
+   ],
+   "answer": 0,
+   "explain": "Cheerful = happy, positive, bright and friendly.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 87",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a12",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "To 'snap your fingers' is a sign of ______.",
+   "options": [
+    "having an idea",
+    "being hungry",
+    "being late",
+    "feeling cold"
+   ],
+   "answer": 0,
+   "explain": "In the story it shows that Farida has an idea.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 87",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a13",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "'______' means falling in small drops.",
+   "answers": [
+    "Dripping",
+    "dripping"
+   ],
+   "explain": "Dripping = falling in small drops.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 87",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a14",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "fill",
+   "prompt": "'______' means to move to more people or places, like news or ideas.",
+   "answers": [
+    "Spread",
+    "spread"
+   ],
+   "explain": "Spread = move to more people or places.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 87",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l1-a15",
+   "unit": "u6",
+   "lesson": "l1",
+   "type": "mcq",
+   "prompt": "Who are the characters in the story?",
+   "options": [
+    "Noor, Ahmed, Farida and Mr. Youssef",
+    "Noor, Mariam and Benban",
+    "Ahmed, Omar and Galala",
+    "Farida, Maher and Noha"
+   ],
+   "answer": 0,
+   "explain": "The story has Noor, Ahmed, Farida, Mr. Youssef and their teacher.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 87",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a16",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Where does the story take place?",
+   "options": [
+    "In a school",
+    "In a hospital",
+    "At the beach",
+    "In a factory"
+   ],
+   "answer": 0,
+   "explain": "The story happens in a busy school.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 88",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a17",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "What problem did the three friends notice?",
+   "options": [
+    "Water was being wasted",
+    "The school had no books",
+    "The garden was closed",
+    "The classroom was dirty"
+   ],
+   "answer": 0,
+   "explain": "They saw dripping taps, a broken pipe and puddles.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 88",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a18",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "A tap in the school bathroom kept ______.",
+   "answers": [
+    "dripping",
+    "Dripping"
+   ],
+   "explain": "The tap kept dripping and wasting water.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 88",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a19",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Who said, 'We need to take better care of our resources'?",
+   "options": [
+    "Ahmed",
+    "Noor",
+    "Farida",
+    "Mr. Youssef"
+   ],
+   "answer": 0,
+   "explain": "Ahmed said it when they saw the waste.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 88",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a20",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "Who snapped her fingers and said, 'Let's do something about it!'?",
+   "options": [
+    "Farida",
+    "Noor",
+    "Ahmed",
+    "The teacher"
+   ],
+   "answer": 0,
+   "explain": "Farida snapped her fingers when she got the idea.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 88",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a21",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "What did the teacher say when the friends told her their idea?",
+   "options": [
+    "That it was a wonderful idea",
+    "That they should forget it",
+    "That it was too expensive",
+    "That they must ask their parents"
+   ],
+   "answer": 0,
+   "explain": "She said, 'That's a wonderful idea. Go for it.'",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 88",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a22",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "The teacher refused to help the students.",
+   "answer": false,
+   "explain": "The teacher encouraged them and told them to go for it.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 88",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a23",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "What did Noor use to write down what she noticed?",
+   "options": [
+    "A notebook",
+    "A tablet",
+    "A camera",
+    "A poster"
+   ],
+   "answer": 0,
+   "explain": "Noor wrote in a notebook.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 89",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a24",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "What did Ahmed use to take photos?",
+   "options": [
+    "A tablet",
+    "A notebook",
+    "A camera",
+    "A phone"
+   ],
+   "answer": 0,
+   "explain": "Ahmed took photos with his tablet.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 89",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a25",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "Farida made bright, ______ posters.",
+   "answers": [
+    "cheerful",
+    "Cheerful"
+   ],
+   "explain": "Her posters were bright and cheerful.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 89",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a26",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "Mr. Youssef was the school cleaner.",
+   "answer": true,
+   "explain": "Mr. Youssef is the school cleaner they spoke to.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 89",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a27",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "What did Noor answer the classmate who made fun of them?",
+   "options": [
+    "Because water is life",
+    "Because the teacher asked us",
+    "Because it is easy",
+    "Because we like posters"
+   ],
+   "answer": 0,
+   "explain": "Noor said, 'Because water is life.'",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 89",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a28",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "tf",
+   "prompt": "The head teacher gave the three friends certificates of achievement.",
+   "answer": true,
+   "explain": "The head teacher gave certificates to the Water Savers.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 90",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a29",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "mcq",
+   "prompt": "What happened after the message spread around the school?",
+   "options": [
+    "Some classes had mini-challenges to save water",
+    "The school closed the bathrooms",
+    "The students stopped helping",
+    "Mr. Youssef left the school"
+   ],
+   "answer": 0,
+   "explain": "Classes started mini-challenges to see who could save the most water.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 90",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l2-a30",
+   "unit": "u6",
+   "lesson": "l2",
+   "type": "fill",
+   "prompt": "Their message began to ______ to more and more students.",
+   "answers": [
+    "spread",
+    "Spread"
+   ],
+   "explain": "The message spread through posters and teachers.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 89",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l3-a31",
+   "unit": "u6",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Noor, Ahmed and Farida were worried about the water because they ______.",
+   "options": [
+    "wanted to save water",
+    "wanted to play",
+    "were thirsty",
+    "did not like the school"
+   ],
+   "answer": 0,
+   "explain": "Their goal was to stop wasting water.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 91",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l3-a32",
+   "unit": "u6",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Farida used ______ to make posters.",
+   "options": [
+    "coloured markers",
+    "paint and clay",
+    "a tablet",
+    "chalk"
+   ],
+   "answer": 0,
+   "explain": "Farida is the artist; she used coloured markers.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 91",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l3-a33",
+   "unit": "u6",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "'Every drop counts' means ______.",
+   "options": [
+    "even small amounts of water matter",
+    "only big leaks matter",
+    "water is cheap",
+    "drops are not important"
+   ],
+   "answer": 0,
+   "explain": "Even a small drop is important, so every drop counts.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 91",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l3-a34",
+   "unit": "u6",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "Mr. Youssef supported the students because ______.",
+   "options": [
+    "he cared about saving water",
+    "he wanted a certificate",
+    "the head teacher asked him",
+    "he was leaving the school"
+   ],
+   "answer": 0,
+   "explain": "He cared about saving water and was pleased to help.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 91",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l3-a35",
+   "unit": "u6",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "In the story, 'dripping' means ______.",
+   "options": [
+    "flowing in small drops",
+    "falling heavily",
+    "freezing",
+    "boiling"
+   ],
+   "answer": 0,
+   "explain": "Dripping = flowing in small drops.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 91",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l3-a36",
+   "unit": "u6",
+   "lesson": "l3",
+   "type": "mcq",
+   "prompt": "In the story, 'leaky' means ______.",
+   "options": [
+    "having holes or cracks",
+    "very clean",
+    "full of water",
+    "new and strong"
+   ],
+   "answer": 0,
+   "explain": "Leaky = having holes or cracks that let water out.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 91",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l3-a37",
+   "unit": "u6",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "The friends stopped their plan when a classmate made fun of them.",
+   "answer": false,
+   "explain": "They did not stop; they kept going.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 91",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l3-a38",
+   "unit": "u6",
+   "lesson": "l3",
+   "type": "tf",
+   "prompt": "The students' posters were hung in the bathrooms and classrooms.",
+   "answer": true,
+   "explain": "Posters went up in bathrooms, classrooms and near the garden taps.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 90",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l4-a39",
+   "unit": "u6",
+   "lesson": "l4",
+   "type": "fill",
+   "prompt": "Water was being ______ from leaky taps and broken pipes.",
+   "answers": [
+    "wasted",
+    "Wasted"
+   ],
+   "explain": "The summary starts with water being wasted.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 92",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l4-a40",
+   "unit": "u6",
+   "lesson": "l4",
+   "type": "fill",
+   "prompt": "The friends wanted to protect this ______ resource.",
+   "answers": [
+    "precious",
+    "Precious"
+   ],
+   "explain": "Water is a precious resource.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 92",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l4-a41",
+   "unit": "u6",
+   "lesson": "l4",
+   "type": "fill",
+   "prompt": "Their ideas began to ______ to the whole school.",
+   "answers": [
+    "spread",
+    "Spread"
+   ],
+   "explain": "The message spread through the school.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 92",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l4-a42",
+   "unit": "u6",
+   "lesson": "l4",
+   "type": "fill",
+   "prompt": "The story shows how ______ and small actions can make a big difference.",
+   "answers": [
+    "teamwork",
+    "Teamwork"
+   ],
+   "explain": "Working as a team made the change.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 92",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l4-a43",
+   "unit": "u6",
+   "lesson": "l4",
+   "type": "fill",
+   "prompt": "The students used a notebook and a tablet to ______ the problems they found.",
+   "answers": [
+    "document",
+    "Document"
+   ],
+   "explain": "They documented the problems with notes and photos.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 92",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-l4-a44",
+   "unit": "u6",
+   "lesson": "l4",
+   "type": "short",
+   "prompt": "Why is saving water important?",
+   "explain": "Because water is precious and life depends on it; wasting it means there is less clean water for everyone.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 92",
+   "marks": 1,
+   "diff": "medium"
+  },
+  {
+   "id": "p6-english-1-u6-l4-a45",
+   "unit": "u6",
+   "lesson": "l4",
+   "type": "short",
+   "prompt": "Write two things you can do at home to save water.",
+   "explain": "Turn off the tap while brushing your teeth, and fix leaky taps quickly.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 92",
+   "marks": 1,
+   "diff": "medium"
+  },
+  {
+   "id": "p6-english-1-u6-l5-a46",
+   "unit": "u6",
+   "lesson": "l5",
+   "type": "essay",
+   "prompt": "What would you do to save water at your school? Write 3-4 sentences.",
+   "explain": "Write what you would check, who you would tell, and what posters or challenges you would make.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 93",
+   "marks": 1,
+   "diff": "hard",
+   "minWords": 30
+  },
+  {
+   "id": "p6-english-1-u6-l5-a47",
+   "unit": "u6",
+   "lesson": "l5",
+   "type": "essay",
+   "prompt": "Design a poster to save water. Write the title, the slogan and what you will draw.",
+   "explain": "A good poster has a short title, a strong slogan like 'Every drop counts', and a clear picture.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 93",
+   "marks": 1,
+   "diff": "hard",
+   "minWords": 25
+  },
+  {
+   "id": "p6-english-1-u6-rev-a48",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "A machine that carries people up a mountain on a wire is a ______.",
+   "options": [
+    "cable car",
+    "statue",
+    "pyramid",
+    "museum"
+   ],
+   "answer": 0,
+   "explain": "A cable car carries people up and down the mountain.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 94",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a49",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "A small object you buy to remember a place is a ______.",
+   "options": [
+    "souvenir",
+    "travel plan",
+    "brochure",
+    "exhibition"
+   ],
+   "answer": 0,
+   "explain": "A souvenir reminds you of a place you visited.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 94",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a50",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "We ______ throw rubbish on the beach.",
+   "options": [
+    "shouldn't",
+    "must",
+    "should",
+    "can"
+   ],
+   "answer": 0,
+   "explain": "Throwing rubbish is not a good idea, so we use shouldn't.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a51",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "You ______ drink plenty of water when you hike.",
+   "options": [
+    "must",
+    "mustn't",
+    "shouldn't",
+    "can't"
+   ],
+   "answer": 0,
+   "explain": "It is very important, so we use must.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a52",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "You ______ touch the statues in the museum.",
+   "options": [
+    "mustn't",
+    "must",
+    "should",
+    "can"
+   ],
+   "answer": 0,
+   "explain": "It is not allowed, so we use mustn't.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a53",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "mcq",
+   "prompt": "We ______ Al Galala City last year.",
+   "options": [
+    "visited",
+    "visit",
+    "visits",
+    "visiting"
+   ],
+   "answer": 0,
+   "explain": "'Last year' needs the past simple: visited.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a54",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "fill",
+   "prompt": "She ______ the beautiful gardens. (see)",
+   "answers": [
+    "saw",
+    "Saw"
+   ],
+   "explain": "See is irregular: saw.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a55",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "fill",
+   "prompt": "My friend ______ to the museum. (not go)",
+   "answers": [
+    "didn't go",
+    "Didn't go",
+    "did not go",
+    "Did not go"
+   ],
+   "explain": "Negative past: didn't + infinitive.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a56",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "fill",
+   "prompt": "I ______ the trip a lot. (enjoy)",
+   "answers": [
+    "enjoyed",
+    "Enjoyed"
+   ],
+   "explain": "Regular verb: enjoy + ed.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a57",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "fill",
+   "prompt": "The ______ Egyptians built the pyramids thousands of years ago.",
+   "answers": [
+    "Ancient",
+    "ancient"
+   ],
+   "explain": "The word from the box is Ancient.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a58",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "fill",
+   "prompt": "My little sister ______ her gift in shiny paper.",
+   "answers": [
+    "wrapped",
+    "Wrapped"
+   ],
+   "explain": "The word from the box is wrapped.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a59",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "fill",
+   "prompt": "Let's ______ the classroom with balloons for the party.",
+   "answers": [
+    "decorate",
+    "Decorate"
+   ],
+   "explain": "The word from the box is decorate.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a60",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "fill",
+   "prompt": "We went hiking in the ______ during our trip.",
+   "answers": [
+    "mountains",
+    "Mountains"
+   ],
+   "explain": "The word from the box is mountains.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  },
+  {
+   "id": "p6-english-1-u6-rev-a61",
+   "unit": "u6",
+   "lesson": "rev",
+   "type": "tf",
+   "prompt": "The past form of 'go' is 'goed'.",
+   "answer": false,
+   "explain": "Go is irregular: went.",
+   "src": "ai",
+   "review": "approved",
+   "page": "ص 95",
+   "marks": 1,
+   "diff": "easy"
+  }
+ ]
+}
