@@ -777,5 +777,91 @@
       "variant": "anas",
       "version": 1
     }
+  ],
+  "papers": [
+    {
+      "bytes": 33980,
+      "durationMin": 150,
+      "grade": "p2",
+      "id": "p2-arabic-1-paper1",
+      "marks": 60,
+      "paperVersion": 1,
+      "sha256": "68c9ba93ceebf6f7cba089f7403cad18e33ca44f581b0efbb607838bf0f3f0d6",
+      "subject": "arabic",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p2-arabic-1-paper1.json"
+    },
+    {
+      "bytes": 21307,
+      "durationMin": 120,
+      "grade": "p2",
+      "id": "p2-english-1-paper1",
+      "marks": 30,
+      "paperVersion": 1,
+      "sha256": "432f14395f47b8cc39323d902635d9f98ed7be2de48924419817debf127dedf2",
+      "subject": "english",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p2-english-1-paper1.json"
+    },
+    {
+      "bytes": 8397,
+      "durationMin": 120,
+      "grade": "p2",
+      "id": "p2-math-1-paper1",
+      "marks": 30,
+      "paperVersion": 1,
+      "sha256": "676913cc7bf9e983d83f1b5f58529b89f09c89551dafca8c533804299efff1e7",
+      "subject": "math",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p2-math-1-paper1.json"
+    },
+    {
+      "bytes": 14458,
+      "durationMin": 120,
+      "grade": "p2",
+      "id": "p2-science-1-paper1",
+      "marks": 30,
+      "paperVersion": 1,
+      "sha256": "65aecf71dd72d6e519acf6c41274b1f4109da9f30efbb6d71fd5448c64d85b5b",
+      "subject": "science",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p2-science-1-paper1.json"
+    },
+    {
+      "bytes": 15339,
+      "durationMin": 60,
+      "grade": "p6",
+      "id": "p6-ict-1-paper1",
+      "marks": 60,
+      "paperVersion": 1,
+      "sha256": "c725b3882ea942851d172747fced670edca71686069810d4ae59fae28e7e108b",
+      "subject": "ict",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p6-ict-1-paper1.json"
+    },
+    {
+      "bytes": 7769,
+      "durationMin": 90,
+      "grade": "p6",
+      "id": "p6-math-1-paper1",
+      "marks": 30,
+      "paperVersion": 1,
+      "sha256": "3adde71615a1d5254a52a2ea0ef2621b5b329f5d20fc23d22da3bdbc2b47e8e1",
+      "subject": "math",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p6-math-1-paper1.json"
+    },
+    {
+      "bytes": 9814,
+      "durationMin": 90,
+      "grade": "p6",
+      "id": "p6-religion-1-paper1",
+      "marks": 30,
+      "paperVersion": 1,
+      "sha256": "1a603d1af4bab507b09a4a89d867d0372cd2929b7d5939a862a2036b17122146",
+      "subject": "religion",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p6-religion-1-paper1.json"
+    }
   ]
 }
