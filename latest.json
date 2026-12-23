@@ -792,16 +792,16 @@
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p2-arabic-1-paper1.json"
     },
     {
-      "bytes": 21307,
+      "bytes": 21396,
       "durationMin": 120,
       "grade": "p2",
       "id": "p2-english-1-paper1",
       "marks": 30,
-      "paperVersion": 1,
-      "sha256": "432f14395f47b8cc39323d902635d9f98ed7be2de48924419817debf127dedf2",
+      "paperVersion": 2,
+      "sha256": "4449dae1a6c8c64c2abf131ea044b8c6b05609cc04539876543aeb01f930d020",
       "subject": "english",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p2-english-1-paper1.json"
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p2-english-1-paper1-v2.json"
     },
     {
       "bytes": 8397,
@@ -809,11 +809,11 @@
       "grade": "p2",
       "id": "p2-math-1-paper1",
       "marks": 30,
-      "paperVersion": 1,
-      "sha256": "676913cc7bf9e983d83f1b5f58529b89f09c89551dafca8c533804299efff1e7",
+      "paperVersion": 2,
+      "sha256": "f4a38684acf84fda6dc97e03cac40ca9e4c308323a5434da72cd19c79e8c28c8",
       "subject": "math",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p2-math-1-paper1.json"
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p2-math-1-paper1-v2.json"
     },
     {
       "bytes": 14458,
@@ -862,6 +862,18 @@
       "subject": "religion",
       "term": 1,
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p6-religion-1-paper1.json"
+    },
+    {
+      "bytes": 6053,
+      "durationMin": 90,
+      "grade": "p6",
+      "id": "p6-english-1-paper1",
+      "marks": 30,
+      "paperVersion": 2,
+      "sha256": "237a643870249d5f26a926778d9b8a6f07142f2a6594bea39ea3403adc75a7e8",
+      "subject": "english",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p6-english-1-paper1-v2.json"
     }
   ]
 }
