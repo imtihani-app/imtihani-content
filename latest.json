@@ -14,16 +14,16 @@
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-social-1-v7.json"
     },
     {
-      "bytes": 274588,
-      "count": 229,
+      "bytes": 308994,
+      "count": 251,
       "grade": "p2",
       "minAppVersion": "1.9.5",
-      "packVersion": 9,
+      "packVersion": 10,
       "publishedAt": "2026-12-21T11:24:32Z",
-      "sha256": "67e43f9fd83412a2bd6be46887738c8992eb3a15f6aac55f9645ab91255e3975",
+      "sha256": "5a124e9e0e999e74849c1b6bfd42c136a6ce063ce811b16be8a0ae9f72fc0c54",
       "subject": "arabic",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-arabic-1-v9.json"
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p2-arabic-1-v10.json"
     },
     {
       "bytes": 97529,
