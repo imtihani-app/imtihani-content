@@ -898,6 +898,30 @@
       "subject": "science",
       "term": 1,
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p6-science-1-paper1.json"
+    },
+    {
+      "bytes": 12378,
+      "durationMin": 120,
+      "grade": "p2",
+      "id": "p2-social-1-paper1",
+      "marks": 30,
+      "paperVersion": 1,
+      "sha256": "dcd0830d59ce69e6dfbcf20669841b5a8f3a65e19c0f967ab0884c484212eef0",
+      "subject": "social",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p2-social-1-paper1.json"
+    },
+    {
+      "bytes": 12553,
+      "durationMin": 90,
+      "grade": "p6",
+      "id": "p6-social-1-paper1",
+      "marks": 30,
+      "paperVersion": 1,
+      "sha256": "f5f1ef4cfd396a398fff1363c5930c3f2116bf0fcd2077ea94a625780327497c",
+      "subject": "social",
+      "term": 1,
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/papers/paper-p6-social-1-paper1.json"
     }
   ]
 }
