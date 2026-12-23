@@ -50,16 +50,16 @@
       "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p6-ict-1-v1.json"
     },
     {
-      "bytes": 428866,
+      "bytes": 428968,
       "count": 483,
       "grade": "p6",
       "minAppVersion": "1.9.5",
-      "packVersion": 2,
-      "publishedAt": "2026-12-21T11:30:00Z",
-      "sha256": "93996c345a3171b910451a47940c112c5839c8ae82dc791c2f8b3b102a62adc1",
+      "packVersion": 3,
+      "publishedAt": "2026-12-23T10:40:00Z",
+      "sha256": "c442ca86252397ef1c19e6fcebea188f952d554ff247b4f2b3d454c82f4652b9",
       "subject": "math",
       "term": 1,
-      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p6-math-1-v2.json"
+      "url": "https://cdn.jsdelivr.net/gh/imtihani-app/imtihani-content@main/packs/pack-p6-math-1-v3.json"
     },
     {
       "bytes": 139355,
