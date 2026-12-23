@@ -1,0 +1,496 @@
+{
+ "durationMin": 120,
+ "grade": "p2",
+ "id": "p2-english-1-paper1",
+ "marks": 30,
+ "schema": "imtihani-paper-1",
+ "sections": [
+  {
+   "questions": [
+    {
+     "diff": "easy",
+     "explain": "النص يقول: «Sara is fourteen years old».",
+     "id": "p2-english-1-paper1-l1",
+     "lesson": "p2:english:1:u1:l1",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Sara is fourteen years old. Every evening she spends three hours on her phone: she watches short videos and chats with her friends. Last week she wrote down her screen time and she was surprised. Now she reads for half an hour before she sleeps, and she plays basketball twice a week with her sister. She says she sleeps better and feels calmer.",
+     "prompt": "How old is Sara?",
+     "review": "approved",
+     "rubric": "Fourteen (14) years old.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u1"
+    },
+    {
+     "diff": "easy",
+     "explain": "النص: «she spends three hours on her phone».",
+     "id": "p2-english-1-paper1-l2",
+     "lesson": "p2:english:1:u1:l1",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Sara is fourteen years old. Every evening she spends three hours on her phone: she watches short videos and chats with her friends. Last week she wrote down her screen time and she was surprised. Now she reads for half an hour before she sleeps, and she plays basketball twice a week with her sister. She says she sleeps better and feels calmer.",
+     "prompt": "How much time does Sara spend on her phone every evening?",
+     "review": "approved",
+     "rubric": "Three hours every evening.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u1"
+    },
+    {
+     "diff": "medium",
+     "explain": "النص يربط بين القراءة قبل النوم واللعب وتناقص وقت الشاشة وبين نوم أفضل.",
+     "id": "p2-english-1-paper1-l3",
+     "lesson": "p2:english:1:u1:l1",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Sara is fourteen years old. Every evening she spends three hours on her phone: she watches short videos and chats with her friends. Last week she wrote down her screen time and she was surprised. Now she reads for half an hour before she sleeps, and she plays basketball twice a week with her sister. She says she sleeps better and feels calmer.",
+     "prompt": "Why does Sara say she sleeps better now?",
+     "review": "approved",
+     "rubric": "Because she reads before she sleeps and plays basketball, so she spends less time on her phone.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u1"
+    }
+   ],
+   "title": "A. Listening (3 marks) — the teacher reads the text aloud twice"
+  },
+  {
+   "questions": [
+    {
+     "answer": 0,
+     "diff": "easy",
+     "explain": "digital footprint = الأثر أو التاريخ الذي تتركه أنشطتك على الإنترنت.",
+     "figure": "",
+     "id": "p2-english-1-u2-r1-01",
+     "lesson": "p2:english:1:u2:l4",
+     "ltr": true,
+     "marks": 1,
+     "options": [
+      "the path or history of your activities online",
+      "the size of your phone",
+      "a kind of shoe",
+      "your school marks"
+     ],
+     "page": "ص 34",
+     "prompt": "\"Digital footprint\" means:",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u2"
+    },
+    {
+     "answer": 0,
+     "diff": "easy",
+     "explain": "privacy = الخصوصية، أي البقاء بعيدًا عن انتباه العامة.",
+     "figure": "",
+     "id": "p2-english-1-u2-r1-02",
+     "lesson": "p2:english:1:u2:l4",
+     "ltr": true,
+     "marks": 1,
+     "options": [
+      "the state of being free from public attention",
+      "having a lot of money",
+      "using the internet fast",
+      "sharing everything"
+     ],
+     "page": "ص 34",
+     "prompt": "\"Privacy\" means:",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u2"
+    },
+    {
+     "answer": 0,
+     "diff": "easy",
+     "explain": "الكتاب ص 20: digital natives = individuals who have grown up with technology.",
+     "figure": "",
+     "id": "p2-english-1-u1-r1-01",
+     "lesson": "p2:english:1:u1:l4",
+     "ltr": true,
+     "marks": 1,
+     "options": [
+      "individuals who have grown up with technology",
+      "people who never use phones",
+      "old-fashioned teachers",
+      "people who sell computers"
+     ],
+     "page": "ص 20",
+     "prompt": "\"Digital natives\" means:",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u1"
+    },
+    {
+     "answer": 0,
+     "diff": "easy",
+     "explain": "lagoon = بحيرة صغيرة قريبة من البحر، مثل Blue Lagoon في أيسلندا.",
+     "figure": "",
+     "id": "p2-english-1-u5-r1-05",
+     "lesson": "p2:english:1:u5:l4",
+     "ltr": true,
+     "marks": 1,
+     "options": [
+      "a small lake near the sea",
+      "a large mass of ice",
+      "a high mountain",
+      "a long river"
+     ],
+     "page": "ص 79",
+     "prompt": "\"Lagoon\" means:",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u5"
+    },
+    {
+     "answer": "online",
+     "answers": [
+      "online"
+     ],
+     "diff": "easy",
+     "explain": "online = على الإنترنت.",
+     "id": "p2-english-1-paper1-g1",
+     "lesson": "p2:english:1:u2:l3",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Every day millions of students go (1) .......... to learn, to play and to chat. But not everything on the internet is safe. You should keep your personal information (2) .........., and you must never (3) .......... your home address or your phone number with people you do not know. Choose a strong (4) .......... and change it every few months. Ask an adult for help if something online makes you worried.",
+     "prompt": "Complete gap (1): Every day millions of students go .......... to learn, to play and to chat.",
+     "review": "approved",
+     "src": "ai",
+     "type": "fill",
+     "unit": "u2"
+    },
+    {
+     "answer": "private",
+     "answers": [
+      "private"
+     ],
+     "diff": "easy",
+     "explain": "private = خاصة، لا يراها الآخرون.",
+     "id": "p2-english-1-paper1-g2",
+     "lesson": "p2:english:1:u2:l3",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Every day millions of students go (1) .......... to learn, to play and to chat. But not everything on the internet is safe. You should keep your personal information (2) .........., and you must never (3) .......... your home address or your phone number with people you do not know. Choose a strong (4) .......... and change it every few months. Ask an adult for help if something online makes you worried.",
+     "prompt": "Complete gap (2): keep your personal information .......... .",
+     "review": "approved",
+     "src": "ai",
+     "type": "fill",
+     "unit": "u2"
+    },
+    {
+     "answer": "share",
+     "answers": [
+      "share"
+     ],
+     "diff": "easy",
+     "explain": "share = تشارك.",
+     "id": "p2-english-1-paper1-g3",
+     "lesson": "p2:english:1:u2:l3",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Every day millions of students go (1) .......... to learn, to play and to chat. But not everything on the internet is safe. You should keep your personal information (2) .........., and you must never (3) .......... your home address or your phone number with people you do not know. Choose a strong (4) .......... and change it every few months. Ask an adult for help if something online makes you worried.",
+     "prompt": "Complete gap (3): you must never .......... your home address with people you do not know.",
+     "review": "approved",
+     "src": "ai",
+     "type": "fill",
+     "unit": "u2"
+    },
+    {
+     "answer": "password",
+     "answers": [
+      "password"
+     ],
+     "diff": "easy",
+     "explain": "password = كلمة السر.",
+     "id": "p2-english-1-paper1-g4",
+     "lesson": "p2:english:1:u2:l3",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Every day millions of students go (1) .......... to learn, to play and to chat. But not everything on the internet is safe. You should keep your personal information (2) .........., and you must never (3) .......... your home address or your phone number with people you do not know. Choose a strong (4) .......... and change it every few months. Ask an adult for help if something online makes you worried.",
+     "prompt": "Complete gap (4): Choose a strong .......... and change it every few months.",
+     "review": "approved",
+     "src": "ai",
+     "type": "fill",
+     "unit": "u2"
+    },
+    {
+     "answer": 0,
+     "diff": "easy",
+     "explain": "النص كله عن عمر وإصلاحه للدراجات ومساعدته لأطفال الشارع.",
+     "id": "p2-english-1-paper1-r1",
+     "lesson": "p2:english:1:u6:l1",
+     "ltr": true,
+     "marks": 0.5,
+     "options": [
+      "a boy who repairs bicycles and helps other children",
+      "how to buy a new bicycle",
+      "why the sea is important",
+      "how to become a teacher"
+     ],
+     "passage": "Omar lives in a small town near the sea. His father's old bicycle broke last winter, and the family could not buy a new one. Omar watched videos, borrowed tools from a neighbour and tried to repair it. The first attempt failed, and the wheel was still bent. He tried again the next week and learned how to change the chain. Now Omar repairs bicycles for the children in his street, and he refuses to take money from them. His teacher says he is patient and generous. Omar says: A broken thing is not useless. It only needs someone who tries again.",
+     "prompt": "The main idea of the text is:",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u6"
+    },
+    {
+     "answer": 0,
+     "diff": "medium",
+     "explain": "generous = كريم، يعطي ويساعد.",
+     "id": "p2-english-1-paper1-r2",
+     "lesson": "p2:english:1:u6:l1",
+     "ltr": true,
+     "marks": 0.5,
+     "options": [
+      "willing to give and help others",
+      "very fast",
+      "easily angry",
+      "fond of money"
+     ],
+     "passage": "Omar lives in a small town near the sea. His father's old bicycle broke last winter, and the family could not buy a new one. Omar watched videos, borrowed tools from a neighbour and tried to repair it. The first attempt failed, and the wheel was still bent. He tried again the next week and learned how to change the chain. Now Omar repairs bicycles for the children in his street, and he refuses to take money from them. His teacher says he is patient and generous. Omar says: A broken thing is not useless. It only needs someone who tries again.",
+     "prompt": "The word \"generous\" in the text means:",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u6"
+    },
+    {
+     "diff": "easy",
+     "explain": "النص: «the family could not buy a new one».",
+     "id": "p2-english-1-paper1-r3",
+     "lesson": "p2:english:1:u6:l1",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Omar lives in a small town near the sea. His father's old bicycle broke last winter, and the family could not buy a new one. Omar watched videos, borrowed tools from a neighbour and tried to repair it. The first attempt failed, and the wheel was still bent. He tried again the next week and learned how to change the chain. Now Omar repairs bicycles for the children in his street, and he refuses to take money from them. His teacher says he is patient and generous. Omar says: A broken thing is not useless. It only needs someone who tries again.",
+     "prompt": "Why could the family not buy a new bicycle?",
+     "review": "approved",
+     "rubric": "Because the old bicycle broke and the family did not have enough money to buy a new one.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u6"
+    },
+    {
+     "diff": "medium",
+     "explain": "العبارة الأخيرة في النص تلخّص الدرس.",
+     "id": "p2-english-1-paper1-r4",
+     "lesson": "p2:english:1:u6:l1",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Omar lives in a small town near the sea. His father's old bicycle broke last winter, and the family could not buy a new one. Omar watched videos, borrowed tools from a neighbour and tried to repair it. The first attempt failed, and the wheel was still bent. He tried again the next week and learned how to change the chain. Now Omar repairs bicycles for the children in his street, and he refuses to take money from them. His teacher says he is patient and generous. Omar says: A broken thing is not useless. It only needs someone who tries again.",
+     "prompt": "What is the lesson of this text? Support your answer from the text.",
+     "review": "approved",
+     "rubric": "الدرس: الشيء المكسور ليس بلا فائدة، ويحتاج فقط من يحاول مرة أخرى — مع الاستشهاد بجملة Omar الأخيرة.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u6"
+    },
+    {
+     "diff": "medium",
+     "explain": "وصف المعلّم «patient and generous» + رفضه أخذ المال.",
+     "id": "p2-english-1-paper1-r5",
+     "lesson": "p2:english:1:u6:l1",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Omar lives in a small town near the sea. His father's old bicycle broke last winter, and the family could not buy a new one. Omar watched videos, borrowed tools from a neighbour and tried to repair it. The first attempt failed, and the wheel was still bent. He tried again the next week and learned how to change the chain. Now Omar repairs bicycles for the children in his street, and he refuses to take money from them. His teacher says he is patient and generous. Omar says: A broken thing is not useless. It only needs someone who tries again.",
+     "prompt": "What can you infer about Omar from his teacher's opinion?",
+     "review": "approved",
+     "rubric": "That he is patient and generous: he keeps trying and helps others without taking money.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u6"
+    },
+    {
+     "diff": "medium",
+     "id": "p2-english-1-paper1-r6",
+     "lesson": "p2:english:1:u6:l1",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Omar lives in a small town near the sea. His father's old bicycle broke last winter, and the family could not buy a new one. Omar watched videos, borrowed tools from a neighbour and tried to repair it. The first attempt failed, and the wheel was still bent. He tried again the next week and learned how to change the chain. Now Omar repairs bicycles for the children in his street, and he refuses to take money from them. His teacher says he is patient and generous. Omar says: A broken thing is not useless. It only needs someone who tries again.",
+     "prompt": "In your opinion, is it better to repair things or to buy new ones? Give a reason.",
+     "review": "approved",
+     "rubric": "إجابة حرّة مع سبب واضح (توفير المال / الحفاظ على البيئة / تعلّم مهارة).",
+     "self": true,
+     "src": "ai",
+     "type": "short",
+     "unit": "u6"
+    },
+    {
+     "diff": "medium",
+     "explain": "The story says Amal loved to build things and filled her room with toys, wires and little machines, so the other children annoyed her and called her strange.",
+     "id": "p2-english-1-u1-l4-04",
+     "lesson": "l4",
+     "marks": 1,
+     "page": "ص 20",
+     "prompt": "Why did the other children call Amal \"strange\"?",
+     "review": "approved",
+     "rubric": "The student should say that she loved to build things and her room was full of old toys, wires and little machines she had created.",
+     "src": "book",
+     "type": "short",
+     "unit": "u1"
+    },
+    {
+     "diff": "medium",
+     "explain": "The story says they agreed on one rule: \"No one is the boss. We work together and listen to everyone's ideas.\"",
+     "id": "p2-english-1-u4-l4-05",
+     "lesson": "l4",
+     "marks": 1,
+     "page": "ص 66",
+     "prompt": "What was the friends' one rule before they sailed?",
+     "review": "approved",
+     "rubric": "The student should quote or report the rule: no one is the boss, they work together and listen to everyone's ideas.",
+     "src": "book",
+     "type": "short",
+     "unit": "u4"
+    },
+    {
+     "diff": "medium",
+     "explain": "The story says they shared their story, inspiring other children to explore, create, and lead with kindness, respect, and teamwork.",
+     "id": "p2-english-1-u6-l4-05",
+     "lesson": "l4",
+     "marks": 1,
+     "page": "ص 93",
+     "prompt": "What did the friends do when they got back to the village?",
+     "review": "approved",
+     "rubric": "The student should say they shared their story and inspired other children to explore, create and lead with kindness, respect and teamwork.",
+     "src": "book",
+     "type": "short",
+     "unit": "u6"
+    }
+   ],
+   "title": "B. Reading (16 marks)"
+  },
+  {
+   "questions": [
+    {
+     "diff": "medium",
+     "id": "p2-english-1-paper1-w1",
+     "lesson": "p2:english:1:u2:l3",
+     "ltr": true,
+     "marks": 1,
+     "prompt": "Rewrite using the word in brackets: People use phones everywhere. (are)",
+     "review": "approved",
+     "rubric": "Phones are used everywhere.",
+     "src": "ai",
+     "type": "rewrite",
+     "unit": "u2"
+    },
+    {
+     "diff": "medium",
+     "id": "p2-english-1-paper1-w2",
+     "lesson": "p2:english:1:u5:l5",
+     "ltr": true,
+     "marks": 1,
+     "prompt": "Rewrite using the word in brackets: She is taller than her sister. (as)",
+     "review": "approved",
+     "rubric": "Her sister is not as tall as she is.",
+     "src": "ai",
+     "type": "rewrite",
+     "unit": "u5"
+    },
+    {
+     "diff": "medium",
+     "id": "p2-english-1-paper1-w3",
+     "lesson": "p2:english:1:u3:l5",
+     "ltr": true,
+     "marks": 1,
+     "prompt": "Rewrite using the word in brackets: I was reading when the phone rang. (while)",
+     "review": "approved",
+     "rubric": "While I was reading, the phone rang.",
+     "src": "ai",
+     "type": "rewrite",
+     "unit": "u3"
+    },
+    {
+     "diff": "hard",
+     "id": "p2-english-1-paper1-w4",
+     "lesson": "p2:english:1:u6:l5",
+     "ltr": true,
+     "marks": 1,
+     "prompt": "Rewrite using the word in brackets: If you don't practise, you won't improve. (unless)",
+     "review": "approved",
+     "rubric": "Unless you practise, you won't improve.",
+     "src": "ai",
+     "type": "rewrite",
+     "unit": "u6"
+    },
+    {
+     "answers": [
+      "I make a plan for the week",
+      "I write a plan for the week"
+     ],
+     "diff": "medium",
+     "id": "p2-english-1-paper1-d1",
+     "lesson": "p2:english:1:u1:l5",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Ali: How do you organise your time after school?\nOmar: (1) ..........\nAli: (2) .......... ?\nOmar: I usually study for one hour and then play football.\nAli: That sounds good. (3) .......... ?\nOmar: Yes, I do my homework before dinner.",
+     "prompt": "Complete the dialogue, gap (1): Omar's answer about how he organises his time.",
+     "review": "approved",
+     "self": true,
+     "src": "ai",
+     "type": "fill",
+     "unit": "u1"
+    },
+    {
+     "answers": [
+      "What do you do first",
+      "What do you do first of all"
+     ],
+     "diff": "medium",
+     "id": "p2-english-1-paper1-d2",
+     "lesson": "p2:english:1:u1:l5",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Ali: How do you organise your time after school?\nOmar: (1) ..........\nAli: (2) .......... ?\nOmar: I usually study for one hour and then play football.\nAli: That sounds good. (3) .......... ?\nOmar: Yes, I do my homework before dinner.",
+     "prompt": "Complete the dialogue, gap (2): Ali's question about what Omar does first.",
+     "review": "approved",
+     "self": true,
+     "src": "ai",
+     "type": "fill",
+     "unit": "u1"
+    },
+    {
+     "answers": [
+      "Do you finish your homework before dinner",
+      "Do you do your homework before dinner"
+     ],
+     "diff": "medium",
+     "id": "p2-english-1-paper1-d3",
+     "lesson": "p2:english:1:u1:l5",
+     "ltr": true,
+     "marks": 1,
+     "passage": "Ali: How do you organise your time after school?\nOmar: (1) ..........\nAli: (2) .......... ?\nOmar: I usually study for one hour and then play football.\nAli: That sounds good. (3) .......... ?\nOmar: Yes, I do my homework before dinner.",
+     "prompt": "Complete the dialogue, gap (3): Ali's question that Omar answers with \"Yes, I do my homework before dinner\".",
+     "review": "approved",
+     "self": true,
+     "src": "ai",
+     "type": "fill",
+     "unit": "u1"
+    },
+    {
+     "diff": "hard",
+     "id": "p2-english-1-paper1-w5",
+     "lesson": "p2:english:1:u3:l5",
+     "ltr": true,
+     "marks": 4,
+     "minWords": 100,
+     "prompt": "Write a text of not less than 100 words about: A challenge you faced and how you dealt with it.",
+     "review": "approved",
+     "rubric": "تُقيَّم على 4 عناصر: صلة الأفكار بالموضوع (1)، المفردات والإملاء (1)، القواعد (1)، وعلامات الترقيم (1).",
+     "src": "ai",
+     "type": "essay",
+     "unit": "u3"
+    }
+   ],
+   "title": "C. Writing (11 marks)"
+  }
+ ],
+ "subject": "english",
+ "term": 1,
+ "title": "Mock Exam — English — Prep 2, Term 1"
+}
