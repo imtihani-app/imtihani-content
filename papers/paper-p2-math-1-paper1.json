@@ -1,0 +1,321 @@
+{
+ "durationMin": 120,
+ "grade": "p2",
+ "id": "p2-math-1-paper1",
+ "marks": 30,
+ "schema": "imtihani-paper-1",
+ "sections": [
+  {
+   "questions": [
+    {
+     "answer": 0,
+     "diff": "easy",
+     "explain": "√5 ≈ 2.236… غير نسبي. أما 0.3 = 3/10، و√(9/25) = 3/5، و∛−125 = −5 فكلها نسبية.",
+     "figure": "",
+     "id": "p2-math-1-q1",
+     "lesson": "l1",
+     "marks": 1,
+     "options": [
+      "√5",
+      "∛−125",
+      "0.3",
+      "⁦√(9/25)⁩"
+     ],
+     "page": "ص 6",
+     "prompt": "أي من الأعداد التالية عدد غير نسبي؟",
+     "review": "approved",
+     "src": "book",
+     "type": "mcq",
+     "unit": "u1"
+    },
+    {
+     "answer": 3,
+     "diff": "medium",
+     "explain": "⁦√50 = 5√2⁩ و ⁦√18 = 3√2⁩، والفرق ⁦2√2⁩.",
+     "figure": "",
+     "id": "p2-math-1-q30",
+     "lesson": "l4",
+     "marks": 1,
+     "options": [
+      "8√2",
+      "√32",
+      "2√8",
+      "2√2"
+     ],
+     "page": "ص 22",
+     "prompt": "بأبسط صورة: √50 − √18 =",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u1"
+    },
+    {
+     "answer": 3,
+     "diff": "medium",
+     "explain": "المشترك 2: ⁦2(3a − 4b)⁩، وبالضرب ترجع للأصل.",
+     "figure": "",
+     "id": "p2-math-1-q46",
+     "lesson": "l1",
+     "marks": 1,
+     "options": [
+      "⁦4(2a − 4b)⁩",
+      "⁦14(a − b)⁩",
+      "⁦6(a − 2b)⁩",
+      "⁦2(3a − 4b)⁩"
+     ],
+     "page": "ص 37",
+     "prompt": "⁦6a − 8b⁩ = .........",
+     "review": "approved",
+     "src": "book",
+     "type": "mcq",
+     "unit": "u2"
+    },
+    {
+     "answer": 1,
+     "diff": "easy",
+     "explain": "العددين ضربهم −20 وجمعهم 1: هما −4 و 5.",
+     "figure": "",
+     "id": "p2-math-1-q52",
+     "lesson": "l2",
+     "marks": 1,
+     "options": [
+      "⁦(x + 4)(x − 5)⁩",
+      "⁦(x − 4)(x + 5)⁩",
+      "⁦(x + 4)(x + 5)⁩",
+      "⁦(x − 4)(x − 5)⁩"
+     ],
+     "page": "ص 44",
+     "prompt": "أي مما يلي يمثل تحليل كثيرة الحدود ⁦x² + x − 20⁩؟",
+     "review": "approved",
+     "src": "book",
+     "type": "mcq",
+     "unit": "u2"
+    },
+    {
+     "answer": 3,
+     "diff": "easy",
+     "explain": "⁦DE⁩ نظير ⁦AB⁩ في التطابق.",
+     "figure": "",
+     "id": "p2-math-1-q78",
+     "lesson": "l1",
+     "marks": 1,
+     "options": [
+      "5 سم",
+      "14 سم",
+      "لا يمكن تحديده",
+      "7 سم"
+     ],
+     "page": "ص 63",
+     "prompt": "إذا كان ⁦ΔABC ≅ ΔDEF⁩ و ⁦AB = 7⁩ سم، فإن ⁦DE =⁩",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u3"
+    },
+    {
+     "answer": 3,
+     "diff": "medium",
+     "explain": "⁦9² + 12² = 81 + 144 = 225 = 15²⁩، فيتحقق عكس النظرية.",
+     "figure": "",
+     "id": "p2-math-1-q82",
+     "lesson": "l2",
+     "marks": 1,
+     "options": [
+      "حاد الزوايا",
+      "منفرج الزاوية",
+      "ليس مثلثًا",
+      "قائم الزاوية"
+     ],
+     "page": "ص 72",
+     "prompt": "إذا كانت ⁦9 , 12 , 15⁩ أطوال أضلاع مثلث، فالمثلث…",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u3"
+    },
+    {
+     "answer": 0,
+     "diff": "easy",
+     "explain": "⁦(6 − 2) × 180 = 720⁩.",
+     "figure": "",
+     "id": "p2-math-1-q101",
+     "lesson": "l6",
+     "marks": 1,
+     "options": [
+      "720°",
+      "540°",
+      "900°",
+      "1080°"
+     ],
+     "page": "ص 98",
+     "prompt": "مجموع الزوايا الداخلة لمضلع سداسي (n = 6) يساوي…",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u3"
+    },
+    {
+     "answer": 2,
+     "diff": "easy",
+     "explain": "لأن كل التكرارات اتجمعت.",
+     "figure": "",
+     "id": "p2-math-1-q107",
+     "lesson": "l1",
+     "marks": 1,
+     "options": [
+      "أكبر تكرار",
+      "نصف مجموع التكرارات",
+      "مجموع التكرارات",
+      "عدد الفئات"
+     ],
+     "page": "ص 107",
+     "prompt": "آخر قيمة في عمود التكرار المتجمع الصاعد تساوي…",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u4"
+    },
+    {
+     "answer": 0,
+     "diff": "easy",
+     "explain": "x̄ = 800 ÷ 50 = 16.",
+     "figure": "",
+     "id": "p2-math-1-d06",
+     "lesson": "p2:math:1:u4:l2",
+     "marks": 1,
+     "options": [
+      "16",
+      "160",
+      "750",
+      "850"
+     ],
+     "page": "ص 117",
+     "prompt": "إذا كان Σ(f·xm) = 800 و Σf = 50، فما الوسط الحسابي x̄؟",
+     "review": "approved",
+     "src": "ai",
+     "type": "mcq",
+     "unit": "u4"
+    }
+   ],
+   "title": "أولًا: اختر الإجابة الصحيحة (٩ درجات)"
+  },
+  {
+   "questions": [
+    {
+     "diff": "medium",
+     "figure": "",
+     "id": "p2-math-1-u1-r1-09",
+     "lesson": "p2:math:1:u1:l4",
+     "marks": 2,
+     "page": "ص 21",
+     "prompt": "بسّط: ⁦√72⁩",
+     "review": "approved",
+     "rubric": "⁦√72 = √(36 × 2) = 6√2⁩.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u1"
+    },
+    {
+     "diff": "medium",
+     "figure": "",
+     "id": "p2-math-1-u1-r1-12",
+     "lesson": "p2:math:1:u1:l5",
+     "marks": 3,
+     "page": "ص 27",
+     "prompt": "بسّط: ⁦(2⁵ × 2³) ÷ 2⁶⁩",
+     "review": "approved",
+     "rubric": "⁦2^(5+3−6) = 2² = 4⁩.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u1"
+    },
+    {
+     "diff": "medium",
+     "figure": "",
+     "id": "p2-math-1-u1-r1-10",
+     "lesson": "p2:math:1:u1:l4",
+     "marks": 3,
+     "page": "ص 21",
+     "prompt": "احسب: ⁦(3√2)²⁩",
+     "review": "approved",
+     "rubric": "⁦(3√2)² = 9 × 2 = 18⁩.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u1"
+    },
+    {
+     "diff": "medium",
+     "id": "p2-math-1-b13",
+     "lesson": "l3",
+     "marks": 2,
+     "page": "ص 46",
+     "prompt": "حلّل: x² + 8x + 16.",
+     "review": "approved",
+     "rubric": "(x + 4)² لأن 8 = 2×4 و16 = 4².",
+     "src": "ai",
+     "type": "short",
+     "unit": "u2"
+    },
+    {
+     "diff": "medium",
+     "figure": "",
+     "id": "p2-math-1-u3-r1-17",
+     "lesson": "p2:math:1:u3:l2",
+     "marks": 3,
+     "page": "ص 70",
+     "prompt": "في مثلث قائم الزاوية ضلعا القائمة 9 سم و12 سم. أوجد طول الوتر.",
+     "review": "approved",
+     "rubric": "⁦c² = 9² + 12² = 81 + 144 = 225⁩ ← c = 15 سم.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u3"
+    },
+    {
+     "diff": "medium",
+     "figure": "",
+     "id": "p2-math-1-u3-r1-18",
+     "lesson": "p2:math:1:u3:l6",
+     "marks": 3,
+     "page": "ص 98",
+     "prompt": "مضلع محدب مجموع قياسات زواياه الداخلة 1440°. أوجد عدد أضلاعه.",
+     "review": "approved",
+     "rubric": "⁦(n − 2) × 180 = 1440⁩ ← ⁦n − 2 = 8⁩ ← n = 10.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u3"
+    },
+    {
+     "diff": "medium",
+     "figure": "",
+     "id": "p2-math-1-u3-r1-20",
+     "lesson": "p2:math:1:u3:l4",
+     "marks": 3,
+     "page": "ص 84",
+     "prompt": "في المثلث ABC، G نقطة تقاطع المتوسطات و AD متوسط طوله 12 سم. أوجد AG و GD.",
+     "review": "approved",
+     "rubric": "⁦AG : GD = 2 : 1⁩ ومجموعهما 12 ← AG = 8 سم، GD = 4 سم.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u3"
+    },
+    {
+     "diff": "medium",
+     "id": "p2-math-1-b23",
+     "lesson": "l2",
+     "marks": 2,
+     "page": "ص 113",
+     "prompt": "فئات 10– و20– بتكرارات 4 و6، احسب الوسط الحسابي.",
+     "review": "approved",
+     "rubric": "(15×4 + 25×6) ÷ 10 = (60 + 150) ÷ 10 = 21.",
+     "src": "ai",
+     "type": "short",
+     "unit": "u4"
+    }
+   ],
+   "title": "ثانيًا: أجب عن الأسئلة الآتية (٢١ درجة)"
+  }
+ ],
+ "subject": "math",
+ "term": 1,
+ "title": "امتحان تجريبي — الرياضيات — الصف الثاني الإعدادي (الترم الأول)"
+}
